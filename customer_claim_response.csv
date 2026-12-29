@@ -1,0 +1,1400 @@
+customer,state,customer_lifetime_value,response,education,gender,monthly_premium_auto,policy_type,total_claim_amount
+XL78013,Oregon,22332.43946,Yes,College,M,97,Corporate Auto,484.013411
+FM55990,California,5989.773931,Yes,College,M,154,Personal Auto,739.2
+CW49887,California,4626.801093,Yes,Master,F,114,Special Auto,547.2
+NJ54277,California,3746.751625,Yes,College,F,94,Personal Auto,19.575683
+MQ68407,Oregon,4376.363592,Yes,Bachelor,F,111,Personal Auto,60.036683
+LO57874,Oregon,2300.691547,Yes,Bachelor,M,63,Corporate Auto,302.4
+KR35099,Washington,7507.455372,Yes,College,M,64,Personal Auto,231.201886
+QG27547,Oregon,2867.312197,Yes,Bachelor,F,78,Personal Auto,374.4
+CJ51511,Arizona,13466.92071,Yes,High School or Below,F,119,Corporate Auto,571.2
+VG56765,Arizona,2471.528431,Yes,High School or Below,M,61,Personal Auto,114.273025
+DO60145,Arizona,4270.034394,Yes,College,M,122,Personal Auto,725.870693
+EC28398,Oregon,5096.673223,Yes,Master,F,65,Corporate Auto,312.0
+EW33419,California,15114.40241,Yes,High School or Below,F,100,Corporate Auto,480.0
+BM92346,California,3919.366722,Yes,High School or Below,F,97,Personal Auto,558.099357
+SH93005,California,6005.847375,Yes,College,M,86,Personal Auto,412.8
+BP28492,Arizona,4834.710493,Yes,College,F,66,Corporate Auto,316.8
+GS85403,Washington,9031.214859,Yes,Master,F,122,Corporate Auto,650.52179
+NR16284,California,7462.926263,Yes,College,F,93,Personal Auto,7.345946
+AZ38648,Washington,11981.98481,Yes,Master,F,62,Personal Auto,257.248789
+AV76907,Oregon,4282.947971,Yes,College,F,109,Personal Auto,166.937747
+ER97256,Arizona,5380.898636,Yes,College,F,67,Personal Auto,321.6
+MW48891,Washington,8007.399376,Yes,High School or Below,F,112,Personal Auto,537.6
+PZ47901,Arizona,5504.139033,Yes,Bachelor,F,73,Corporate Auto,350.4
+HX74855,Washington,2471.528431,Yes,High School or Below,M,61,Personal Auto,114.273025
+WJ57919,California,2674.730716,Yes,College,M,69,Special Auto,331.2
+CI60365,California,34611.37896,Yes,High School or Below,F,109,Special Auto,523.2
+BL29046,Oregon,5332.462694,Yes,Doctor,F,66,Corporate Auto,309.577946
+QP69826,Arizona,3567.503755,Yes,Bachelor,M,102,Corporate Auto,660.430456
+YZ19736,Arizona,2580.849899,Yes,College,M,66,Personal Auto,316.8
+XQ51968,California,5568.947534,Yes,High School or Below,M,79,Corporate Auto,407.440238
+WH20102,California,9095.049868,Yes,College,M,116,Personal Auto,556.8
+GL66847,Arizona,8256.2978,Yes,Bachelor,F,69,Personal Auto,159.383042
+QT27514,California,5318.89664,Yes,Bachelor,F,67,Personal Auto,321.6
+BL90769,California,33473.34946,Yes,Bachelor,F,106,Personal Auto,508.8
+WK24299,California,4772.943848,Yes,High School or Below,M,133,Personal Auto,638.4
+FM52759,Nevada,5548.031892,Yes,Bachelor,M,69,Personal Auto,331.2
+RF94484,Oregon,4605.036646,Yes,College,F,63,Corporate Auto,302.4
+JC38573,Oregon,5528.212807,Yes,Bachelor,M,72,Corporate Auto,345.6
+PT40521,California,4334.064096,Yes,Bachelor,F,123,Corporate Auto,590.4
+WO95180,California,2397.036098,Yes,High School or Below,F,65,Corporate Auto,572.072106
+BL44722,Nevada,41787.90343,Yes,High School or Below,F,119,Personal Auto,571.2
+ZX73673,Arizona,5555.830205,Yes,Bachelor,M,72,Personal Auto,471.443077
+GH48839,California,11790.49617,Yes,College,M,66,Corporate Auto,316.8
+GX47381,California,9657.579498,Yes,High School or Below,M,131,Corporate Auto,628.8
+VS42598,California,8256.2978,Yes,Bachelor,F,69,Personal Auto,159.383042
+FX57380,California,5217.513287,Yes,Bachelor,F,66,Personal Auto,261.930545
+JY16280,California,2514.59196,Yes,High School or Below,F,65,Personal Auto,156.124914
+YC69616,Arizona,2719.506996,Yes,College,F,72,Personal Auto,345.6
+LR10110,Washington,5504.139033,Yes,Bachelor,F,73,Corporate Auto,350.4
+VF17463,Oregon,8658.863813,Yes,College,M,109,Personal Auto,400.181882
+GV91160,Oregon,2886.451602,Yes,High School or Below,F,78,Personal Auto,486.278557
+QH48047,Oregon,11790.49617,Yes,College,M,66,Personal Auto,316.8
+DA57177,Oregon,4282.947971,Yes,College,F,109,Personal Auto,166.937747
+VW13019,Nevada,4904.894731,Yes,College,F,139,Corporate Auto,667.2
+XV69290,California,22332.43946,Yes,College,M,97,Corporate Auto,484.013411
+YD45065,Oregon,8714.922135,Yes,College,F,118,Personal Auto,566.4
+DL53457,California,4605.036646,Yes,College,F,63,Personal Auto,302.4
+KX18446,Washington,6689.022728,Yes,High School or Below,M,84,Corporate Auto,599.000883
+LZ34046,Oregon,23594.6802,Yes,Bachelor,M,66,Personal Auto,86.461582
+DY38083,California,8838.085637,Yes,Bachelor,M,114,Personal Auto,133.425609
+IX68587,Nevada,5096.673223,Yes,Master,F,65,Personal Auto,312.0
+JP10227,California,12280.76661,Yes,College,M,102,Corporate Auto,489.6
+WS25565,California,8509.850887,Yes,Master,M,74,Personal Auto,523.888845
+ZU73588,California,5989.773931,Yes,College,M,154,Personal Auto,739.2
+RA89822,California,34611.37896,Yes,High School or Below,F,109,Personal Auto,523.2
+CO12132,California,8879.790017,Yes,High School or Below,F,113,Personal Auto,528.20086
+VE52406,California,2471.528431,Yes,High School or Below,M,61,Corporate Auto,114.273025
+AY55759,California,20096.89337,Yes,High School or Below,F,71,Personal Auto,379.029102
+QD86074,Oregon,9035.671134,Yes,High School or Below,F,113,Corporate Auto,542.4
+JO17193,Washington,2300.691547,Yes,Bachelor,M,63,Personal Auto,302.4
+WY58284,California,8622.835375,Yes,Bachelor,M,73,Personal Auto,350.4
+KO44736,Oregon,16979.79757,Yes,Bachelor,M,73,Personal Auto,525.6
+AY35539,Oregon,2530.705137,Yes,Bachelor,F,63,Personal Auto,61.769564
+MW57614,Arizona,2359.423599,Yes,Bachelor,F,63,Personal Auto,352.394515
+SS63511,California,8564.768226,Yes,High School or Below,M,107,Corporate Auto,178.006524
+KT26739,Nevada,3554.845264,Yes,Master,F,88,Personal Auto,55.510526
+LB25094,California,2530.705137,Yes,Bachelor,F,63,Special Auto,61.769564
+FL85008,Oregon,13466.92071,Yes,High School or Below,F,119,Personal Auto,571.2
+FQ24781,Oregon,2574.020376,Yes,Master,F,65,Personal Auto,42.689135
+KN34250,Oregon,10208.92761,Yes,College,F,129,Corporate Auto,619.2
+GC40999,Oregon,11790.49617,Yes,College,M,66,Personal Auto,316.8
+KE36052,Arizona,5325.724541,Yes,High School or Below,M,73,Corporate Auto,496.474767
+BU72276,California,5318.89664,Yes,Bachelor,F,67,Personal Auto,321.6
+PD66941,Arizona,4458.113369,Yes,Bachelor,M,65,Personal Auto,312.0
+HX21307,Oregon,2616.613903,Yes,College,M,66,Personal Auto,316.8
+JX50349,Oregon,2472.469209,Yes,College,F,62,Personal Auto,208.598246
+IU54219,Oregon,16301.9676,Yes,Master,F,85,Special Auto,574.024018
+HM94328,Arizona,6047.02516,Yes,College,M,76,Corporate Auto,364.8
+PS68884,California,4686.469674,Yes,College,M,118,Corporate Auto,566.4
+UK52289,Arizona,2582.408525,Yes,Bachelor,F,64,Special Auto,201.455005
+KH58171,California,2551.226692,Yes,Master,M,63,Personal Auto,392.235698
+XX88364,California,8622.835375,Yes,Bachelor,M,73,Corporate Auto,350.4
+AW36627,California,4428.031583,Yes,High School or Below,F,110,Personal Auto,303.872752
+EV95033,Oregon,2551.226692,Yes,Master,M,63,Special Auto,392.235698
+MM10866,California,8609.158215,Yes,Bachelor,F,107,Personal Auto,289.040734
+ZZ49347,Oregon,2592.437797,Yes,High School or Below,M,65,Personal Auto,312.0
+XR82418,California,4984.618655,Yes,Bachelor,M,62,Personal Auto,80.73124
+VX85673,Arizona,4250.282624,Yes,High School or Below,F,61,Personal Auto,292.8
+KB18303,California,8658.863813,Yes,College,M,109,Corporate Auto,400.181882
+WZ45123,California,14435.67365,Yes,Master,M,119,Personal Auto,109.906628
+CK31454,Arizona,5107.163002,Yes,Bachelor,F,65,Special Auto,288.572108
+LQ23049,California,2491.257604,Yes,High School or Below,F,65,Personal Auto,329.206567
+PY98628,Arizona,5568.947534,Yes,High School or Below,M,79,Personal Auto,407.440238
+XQ19793,Arizona,4772.943848,Yes,High School or Below,M,133,Personal Auto,638.4
+PU42145,California,24127.50402,Yes,Bachelor,M,71,Personal Auto,511.2
+GC81619,Oregon,4626.801093,Yes,Master,F,114,Personal Auto,547.2
+FC46260,California,5217.513287,Yes,Bachelor,F,66,Corporate Auto,261.930545
+DH99299,California,8717.049833,Yes,College,M,74,Personal Auto,355.2
+GX51965,California,8564.768226,Yes,High School or Below,M,107,Personal Auto,178.006524
+XO42145,Oregon,3933.813993,Yes,High School or Below,M,103,Personal Auto,674.973614
+DU39756,Nevada,4170.687348,Yes,Master,F,107,Corporate Auto,513.6
+NG62780,Oregon,4250.282624,Yes,High School or Below,F,61,Personal Auto,292.8
+YJ69332,Oregon,6503.397049,Yes,High School or Below,F,84,Personal Auto,451.670309
+FG24850,Oregon,5096.673223,Yes,Master,F,65,Personal Auto,312.0
+TG95261,California,9031.214859,Yes,Master,F,122,Personal Auto,650.52179
+XB77333,Oregon,13197.92893,Yes,College,F,68,Personal Auto,326.4
+YZ19736,Arizona,2580.849899,Yes,College,M,66,Personal Auto,316.8
+EA27048,California,8646.504109,Yes,High School or Below,F,108,Personal Auto,369.818708
+EF87528,Arizona,4636.54647,Yes,College,M,66,Special Auto,316.8
+XW34862,Nevada,11981.98481,Yes,Master,F,62,Special Auto,257.248789
+RA14734,Arizona,8646.504109,Yes,High School or Below,F,108,Personal Auto,369.818708
+VO29645,Oregon,5169.49937,Yes,High School or Below,M,73,Personal Auto,350.4
+YT91759,California,6366.225775,Yes,High School or Below,M,80,Personal Auto,384.0
+GA50461,Oregon,4726.869327,Yes,Bachelor,F,124,Personal Auto,839.348464
+KH81863,Oregon,4605.036646,Yes,College,F,63,Corporate Auto,302.4
+OY70124,Washington,12741.84754,Yes,Bachelor,F,106,Personal Auto,419.365958
+JM47657,Oregon,2491.257604,Yes,High School or Below,F,65,Personal Auto,329.206567
+TZ47750,Nevada,8509.850887,Yes,Master,M,74,Personal Auto,523.888845
+MU57098,Oregon,5678.050167,Yes,Bachelor,F,76,Personal Auto,364.8
+MQ68407,Oregon,4376.363592,Yes,Bachelor,F,111,Personal Auto,60.036683
+ID15010,Oregon,10972.06778,Yes,Doctor,M,137,Personal Auto,657.6
+BK61065,California,5479.555081,Yes,Master,M,68,Personal Auto,326.4
+TY26512,California,3436.134281,Yes,Doctor,M,88,Personal Auto,91.834668
+PL54420,Arizona,33473.34946,Yes,Bachelor,F,106,Personal Auto,508.8
+YI83073,California,4250.282624,Yes,High School or Below,F,61,Personal Auto,292.8
+VE72838,Arizona,13770.97618,Yes,High School or Below,F,116,Personal Auto,556.8
+VY23882,Arizona,5548.031892,Yes,Bachelor,M,69,Personal Auto,331.2
+BG51419,Washington,4362.931238,Yes,College,M,110,Corporate Auto,528.0
+YN61339,Oregon,4330.38602,Yes,College,M,107,Personal Auto,513.6
+YQ98465,California,26197.41498,Yes,High School or Below,F,113,Personal Auto,542.4
+NM95102,Oregon,7285.030983,Yes,High School or Below,M,61,Personal Auto,386.031248
+SL98898,Nevada,9048.983447,Yes,High School or Below,M,119,Personal Auto,571.2
+ES57969,Oregon,2453.570794,Yes,Bachelor,M,69,Personal Auto,331.2
+AS48176,Oregon,12168.74492,Yes,Bachelor,M,115,Personal Auto,828.0
+HP87787,Arizona,8838.085637,Yes,Bachelor,M,114,Corporate Auto,133.425609
+GW33762,Oregon,6846.150323,Yes,Bachelor,F,95,Personal Auto,456.0
+WD88264,Washington,12298.6863,Yes,High School or Below,M,113,Corporate Auto,542.4
+UQ16798,Arizona,10208.92761,Yes,College,F,129,Personal Auto,619.2
+VA30351,Oregon,5595.389905,Yes,High School or Below,F,71,Personal Auto,340.8
+OB69329,California,6273.911874,Yes,College,F,86,Personal Auto,412.8
+JA34909,California,2722.210707,Yes,College,F,71,Corporate Auto,398.502948
+BK21146,Arizona,22103.5072,Yes,College,M,102,Personal Auto,489.6
+CT84535,California,3885.456401,Yes,College,M,105,Personal Auto,504.0
+KK38827,California,4170.687348,Yes,Master,F,107,Personal Auto,513.6
+WT86597,Oregon,13024.13012,Yes,Master,M,125,Personal Auto,900.0
+BP92643,Arizona,13770.97618,Yes,High School or Below,F,116,Personal Auto,556.8
+OC83172,Oregon,8256.2978,Yes,Bachelor,F,69,Personal Auto,159.383042
+KB18303,California,8658.863813,Yes,College,M,109,Corporate Auto,400.181882
+FD45309,Oregon,5568.947534,Yes,High School or Below,M,79,Personal Auto,407.440238
+HP55853,California,22332.43946,Yes,College,M,97,Corporate Auto,484.013411
+RC44077,California,2810.464447,Yes,Bachelor,M,71,Personal Auto,340.8
+AL35726,Oregon,3746.751625,Yes,College,F,94,Personal Auto,19.575683
+AK61491,Oregon,2491.317024,Yes,Doctor,M,62,Personal Auto,67.530904
+OH91173,California,3873.647046,Yes,College,M,105,Personal Auto,701.708239
+US45383,California,12280.76661,Yes,College,M,102,Personal Auto,489.6
+MN83273,California,41787.90343,Yes,High School or Below,F,119,Personal Auto,571.2
+XC85830,Oregon,4118.588554,Yes,Bachelor,F,103,Corporate Auto,494.4
+EV68375,California,4330.38602,Yes,College,M,107,Personal Auto,513.6
+IG62421,Nevada,3436.134281,Yes,Doctor,M,88,Personal Auto,91.834668
+JC93010,California,4929.549699,Yes,Bachelor,M,63,Personal Auto,351.270869
+FO13070,California,5780.182197,Yes,High School or Below,M,74,Personal Auto,787.993313
+RF94484,Oregon,4605.036646,Yes,College,F,63,Corporate Auto,302.4
+CK85904,California,13466.92071,Yes,High School or Below,F,119,Corporate Auto,571.2
+CX20455,Arizona,22103.5072,Yes,College,M,102,Corporate Auto,489.6
+PZ47901,Arizona,5504.139033,Yes,Bachelor,F,73,Corporate Auto,350.4
+IX35050,Arizona,23594.6802,Yes,Bachelor,M,66,Special Auto,86.461582
+GB94407,California,12280.76661,Yes,College,M,102,Corporate Auto,489.6
+WD84153,California,2248.449633,Yes,Bachelor,F,63,Corporate Auto,347.857619
+BV57364,Arizona,8092.87696,Yes,College,M,102,Personal Auto,369.614729
+MD33155,California,2580.849899,Yes,College,M,66,Corporate Auto,316.8
+HE60335,Washington,3939.00637,Yes,Bachelor,F,99,Corporate Auto,882.871945
+LI31082,California,12741.84754,Yes,Bachelor,F,106,Personal Auto,419.365958
+UL80763,Oregon,4014.453113,Yes,Doctor,F,99,Personal Auto,475.2
+RV14138,Nevada,4334.064096,Yes,Bachelor,F,123,Personal Auto,590.4
+AS17174,Oregon,2471.528431,Yes,High School or Below,M,61,Personal Auto,114.273025
+CA52541,California,3808.122147,Yes,College,F,94,Corporate Auto,451.2
+EN61670,Arizona,5332.462694,Yes,Doctor,F,66,Personal Auto,309.577946
+TN17395,California,22103.5072,Yes,College,M,102,Personal Auto,489.6
+TA89713,Oregon,5389.499465,Yes,College,M,136,Personal Auto,57.712985
+ET39822,California,8256.2978,Yes,Bachelor,F,69,Personal Auto,159.383042
+BX20227,Oregon,6521.368813,Yes,College,F,82,Personal Auto,393.6
+NI78185,California,2393.915369,Yes,College,M,70,Personal Auto,425.266308
+CR76145,California,3885.456401,Yes,College,M,105,Personal Auto,504.0
+MP47256,California,22658.53652,Yes,Bachelor,M,67,Personal Auto,404.817249
+PA48777,Washington,2491.257604,Yes,High School or Below,F,65,Personal Auto,329.206567
+PR51268,Arizona,4014.453113,Yes,Doctor,F,99,Personal Auto,475.2
+TT36693,Nevada,4362.931238,Yes,College,M,110,Personal Auto,528.0
+AM89558,Nevada,4636.54647,Yes,College,M,66,Corporate Auto,316.8
+MX93069,Oregon,5073.282126,Yes,Doctor,M,125,Personal Auto,600.0
+TN76120,Washington,5528.212807,Yes,Bachelor,M,72,Personal Auto,345.6
+SS63511,California,8564.768226,Yes,High School or Below,M,107,Corporate Auto,178.006524
+QX67584,Nevada,8646.504109,Yes,High School or Below,F,108,Personal Auto,369.818708
+WE93328,Nevada,3919.366722,Yes,High School or Below,F,97,Corporate Auto,558.099357
+WF53890,Arizona,5217.513287,Yes,Bachelor,F,66,Personal Auto,261.930545
+SN23932,Arizona,3237.996209,Yes,Master,M,83,Personal Auto,326.281835
+XQ44462,Oregon,2674.730716,Yes,College,M,69,Corporate Auto,331.2
+QZ81258,Oregon,13197.92893,Yes,College,F,68,Personal Auto,326.4
+SW57539,California,8714.922135,Yes,College,F,118,Corporate Auto,566.4
+DF40318,Oregon,2551.226692,Yes,Master,M,63,Corporate Auto,392.235698
+CD86811,Arizona,4458.113369,Yes,Bachelor,M,65,Personal Auto,312.0
+RT22532,Arizona,3954.344534,Yes,Bachelor,M,103,Personal Auto,535.080276
+PH97342,Arizona,26197.41498,Yes,High School or Below,F,113,Personal Auto,542.4
+SF25048,California,8092.87696,Yes,College,M,102,Personal Auto,369.614729
+LO77543,Washington,2616.613903,Yes,College,M,66,Special Auto,316.8
+RX66745,Washington,22658.53652,Yes,Bachelor,M,67,Corporate Auto,404.817249
+PL78574,Arizona,12157.32992,Yes,High School or Below,M,103,Personal Auto,494.4
+QV89210,Nevada,5979.724161,Yes,High School or Below,F,76,Corporate Auto,547.2
+CK85904,California,13466.92071,Yes,High School or Below,F,119,Corporate Auto,571.2
+WZ45103,California,5678.050167,Yes,Bachelor,F,76,Personal Auto,364.8
+XN18885,Oregon,7285.030983,Yes,High School or Below,M,61,Personal Auto,386.031248
+RB38792,Oregon,5389.499465,Yes,College,M,136,Personal Auto,57.712985
+ZJ86769,Nevada,4686.469674,Yes,College,M,118,Personal Auto,566.4
+ZC75052,California,22658.53652,Yes,Bachelor,M,67,Personal Auto,404.817249
+CX22458,California,9075.768214,Yes,Master,M,116,Personal Auto,158.077504
+IY38767,Oregon,5325.724541,Yes,High School or Below,M,73,Personal Auto,496.474767
+LR10110,Washington,5504.139033,Yes,Bachelor,F,73,Corporate Auto,350.4
+AJ58038,California,2396.219292,Yes,Bachelor,F,66,Corporate Auto,433.160284
+MI91352,California,8382.478392,Yes,Bachelor,M,71,Personal Auto,791.878042
+TB40283,California,14635.45158,Yes,Bachelor,F,139,Corporate Auto,667.2
+WU50951,Washington,6846.150323,Yes,Bachelor,F,95,Personal Auto,456.0
+FN69743,California,4636.54647,Yes,College,M,66,Corporate Auto,316.8
+TJ30081,Arizona,12036.62051,Yes,Bachelor,M,104,Personal Auto,499.2
+NV14535,Nevada,10408.96865,Yes,High School or Below,M,101,Personal Auto,523.815839
+OY96856,Oregon,8044.872393,Yes,Bachelor,M,67,Personal Auto,284.000172
+VZ79366,California,4362.931238,Yes,College,M,110,Personal Auto,528.0
+BE33446,Arizona,5015.009472,Yes,Bachelor,F,130,Personal Auto,624.0
+EN61670,Arizona,5332.462694,Yes,Doctor,F,66,Personal Auto,309.577946
+UQ34669,Arizona,5757.442258,Yes,Master,M,72,Personal Auto,174.041566
+YH60476,Oregon,5780.182197,Yes,High School or Below,M,74,Corporate Auto,787.993313
+UR42360,California,16979.79757,Yes,Bachelor,M,73,Personal Auto,525.6
+FV58292,Oregon,5555.830205,Yes,Bachelor,M,72,Personal Auto,471.443077
+IC94523,California,11638.89947,Yes,College,F,102,Personal Auto,489.6
+OR40901,California,12731.95161,Yes,Doctor,M,105,Corporate Auto,504.0
+UM14135,Nevada,3265.156348,Yes,Bachelor,F,82,Personal Auto,393.6
+MD40054,Oregon,6369.262355,Yes,High School or Below,M,83,Personal Auto,398.4
+DV58197,California,8256.2978,Yes,Bachelor,F,69,Personal Auto,159.383042
+PF24757,Arizona,6521.368813,Yes,College,F,82,Personal Auto,393.6
+UM26324,Washington,5838.89915,Yes,High School or Below,M,73,Corporate Auto,281.295903
+GM37281,California,2582.408525,Yes,Bachelor,F,64,Personal Auto,201.455005
+TN79487,California,4458.113369,Yes,Bachelor,M,65,Personal Auto,312.0
+HP56518,Oregon,5548.031892,Yes,Bachelor,M,69,Personal Auto,331.2
+IY37465,Arizona,4929.549699,Yes,Bachelor,M,63,Corporate Auto,351.270869
+OQ51004,California,3954.344534,Yes,Bachelor,M,103,Personal Auto,535.080276
+PJ36749,Washington,5597.12496,Yes,High School or Below,F,139,Personal Auto,667.2
+RW51650,Oregon,8622.835375,Yes,Bachelor,M,73,Personal Auto,350.4
+BU70181,Arizona,5757.442258,Yes,Master,M,72,Personal Auto,174.041566
+WY53775,Arizona,8382.630118,Yes,High School or Below,M,117,Personal Auto,561.6
+MV81355,California,8819.018934,Yes,High School or Below,M,110,Personal Auto,528.0
+ZL82075,Nevada,5479.555081,Yes,Master,M,68,Corporate Auto,326.4
+RP19541,Arizona,7582.113842,Yes,College,M,64,Personal Auto,268.471802
+MZ81826,Arizona,9035.671134,Yes,High School or Below,F,113,Personal Auto,542.4
+NS51605,Oregon,8509.850887,Yes,Master,M,74,Personal Auto,523.888845
+ZO29478,Washington,26197.41498,Yes,High School or Below,F,113,Personal Auto,542.4
+JX26859,California,3528.044252,Yes,Doctor,M,92,Personal Auto,441.6
+WX92260,Washington,2004.350666,Yes,College,F,66,Corporate Auto,316.8
+MD45928,Arizona,13770.97618,Yes,High School or Below,F,116,Personal Auto,556.8
+XR52852,Oregon,2004.350666,Yes,College,F,66,Special Auto,316.8
+VQ76590,Arizona,16473.16905,Yes,Bachelor,M,106,Personal Auto,508.8
+YR10848,California,4118.588554,Yes,Bachelor,F,103,Personal Auto,494.4
+OA57352,Arizona,6273.911874,Yes,College,F,86,Personal Auto,412.8
+JO35068,Nevada,2538.62632,Yes,Bachelor,M,71,Personal Auto,340.8
+AR75105,California,7805.31287,Yes,College,F,106,Personal Auto,508.8
+NA27429,Nevada,3644.833554,Yes,High School or Below,F,90,Personal Auto,432.0
+UM28580,Oregon,4428.031583,Yes,High School or Below,F,110,Personal Auto,303.872752
+NW19960,Oregon,9095.049868,Yes,College,M,116,Personal Auto,556.8
+XW89091,California,9816.528302,Yes,College,M,62,Personal Auto,128.969729
+ZV32968,Oregon,7285.030983,Yes,High School or Below,M,61,Personal Auto,386.031248
+WI75766,Arizona,10083.48688,Yes,High School or Below,F,90,Personal Auto,571.479602
+ZN65873,California,3731.504584,Yes,High School or Below,F,96,Corporate Auto,460.8
+RH71877,Arizona,4770.550911,Yes,College,F,65,Personal Auto,362.774545
+MW70227,California,6047.02516,Yes,College,M,76,Personal Auto,364.8
+ZF81243,Nevada,4376.363592,Yes,Bachelor,F,111,Personal Auto,60.036683
+SZ35936,Oregon,26197.41498,Yes,High School or Below,F,113,Corporate Auto,542.4
+XH46220,California,3746.751625,Yes,College,F,94,Corporate Auto,19.575683
+TU67471,Washington,20096.89337,Yes,High School or Below,F,71,Personal Auto,379.029102
+SB24397,California,7519.133631,Yes,High School or Below,M,95,Personal Auto,185.355353
+JX60415,Arizona,3554.845264,Yes,Master,F,88,Personal Auto,55.510526
+LU12532,California,6503.397049,Yes,High School or Below,F,84,Personal Auto,451.670309
+AU45793,Arizona,3436.134281,Yes,Doctor,M,88,Corporate Auto,91.834668
+WS47147,California,22103.5072,Yes,College,M,102,Personal Auto,489.6
+CJ29883,Arizona,5332.462694,Yes,Doctor,F,66,Personal Auto,309.577946
+OW68478,California,12298.6863,Yes,High School or Below,M,113,Corporate Auto,542.4
+AU91447,Oregon,12731.95161,Yes,Doctor,M,105,Special Auto,504.0
+EL93539,California,5757.442258,Yes,Master,M,72,Special Auto,174.041566
+CJ51511,Arizona,13466.92071,Yes,High School or Below,F,119,Corporate Auto,571.2
+PP97061,Nevada,4282.947971,Yes,College,F,109,Personal Auto,166.937747
+OQ15169,Washington,5597.12496,Yes,High School or Below,F,139,Corporate Auto,667.2
+LV81383,Washington,3731.504584,Yes,High School or Below,F,96,Personal Auto,460.8
+BU15334,California,4170.687348,Yes,Master,F,107,Corporate Auto,513.6
+DQ98402,Nevada,3644.833554,Yes,High School or Below,F,90,Corporate Auto,432.0
+NG82219,Oregon,2582.408525,Yes,Bachelor,F,64,Personal Auto,201.455005
+GP20408,Oregon,3808.122147,Yes,College,F,94,Personal Auto,451.2
+MY88518,Nevada,3528.044252,Yes,Doctor,M,92,Personal Auto,441.6
+KG83280,California,3096.511217,Yes,College,F,79,Personal Auto,379.2
+VC83809,California,3436.134281,Yes,Doctor,M,88,Personal Auto,91.834668
+KX99703,Oregon,6273.911874,Yes,College,F,86,Personal Auto,412.8
+AN79079,Arizona,12731.95161,Yes,Doctor,M,105,Personal Auto,504.0
+HS79851,Oregon,6057.07208,Yes,Bachelor,M,83,Personal Auto,398.4
+MR57294,California,5639.941974,Yes,High School or Below,M,70,Personal Auto,425.800112
+WL40338,California,5107.163002,Yes,Bachelor,F,65,Personal Auto,288.572108
+RD28560,Washington,12741.84754,Yes,Bachelor,F,106,Corporate Auto,419.365958
+JY45873,Washington,5015.009472,Yes,Bachelor,F,130,Corporate Auto,624.0
+AY55759,California,20096.89337,Yes,High School or Below,F,71,Personal Auto,379.029102
+EV39201,California,3861.486269,Yes,College,F,95,Personal Auto,281.110788
+QA72881,Oregon,8658.863813,Yes,College,M,109,Personal Auto,400.181882
+IE82679,California,2453.570794,Yes,Bachelor,M,69,Personal Auto,331.2
+IC94523,California,11638.89947,Yes,College,F,102,Personal Auto,489.6
+ZF27999,Nevada,4904.894731,Yes,College,F,139,Personal Auto,667.2
+UQ62739,Oregon,4270.034394,Yes,College,M,122,Corporate Auto,725.870693
+DC78147,Arizona,13727.79972,Yes,College,M,126,Personal Auto,604.8
+XP61922,California,2530.705137,Yes,Bachelor,F,63,Personal Auto,61.769564
+QK90365,Oregon,16301.9676,Yes,Master,F,85,Personal Auto,574.024018
+GJ99406,Arizona,7462.926263,Yes,College,F,93,Corporate Auto,7.345946
+GV33313,Arizona,5107.163002,Yes,Bachelor,F,65,Personal Auto,288.572108
+TV35668,California,2722.210707,Yes,College,F,71,Personal Auto,398.502948
+FH43628,California,25464.82059,Yes,College,F,97,Personal Auto,465.6
+AR69517,California,11790.49617,Yes,College,M,66,Corporate Auto,316.8
+YU72630,Arizona,2592.437797,Yes,High School or Below,M,65,Personal Auto,312.0
+YE67531,Oregon,8382.630118,Yes,High School or Below,M,117,Personal Auto,561.6
+EI17753,Oregon,4428.031583,Yes,High School or Below,F,110,Personal Auto,303.872752
+BL79888,Oregon,34611.37896,Yes,High School or Below,F,109,Personal Auto,523.2
+VR66049,Washington,6689.022728,Yes,High School or Below,M,84,Corporate Auto,599.000883
+JJ97525,California,4929.549699,Yes,Bachelor,M,63,Personal Auto,351.270869
+JC45487,Washington,5639.941974,Yes,High School or Below,M,70,Personal Auto,425.800112
+CM59084,Oregon,3600.934326,Yes,High School or Below,F,101,Corporate Auto,694.598288
+VC34764,California,7019.177186,Yes,College,M,63,Personal Auto,302.4
+HN45134,Arizona,5757.442258,Yes,Master,M,72,Personal Auto,174.041566
+ES16126,California,4330.38602,Yes,College,M,107,Personal Auto,513.6
+KD63998,California,2674.730716,Yes,College,M,69,Personal Auto,331.2
+UI99818,Oregon,4349.30875,Yes,College,F,108,Personal Auto,112.660916
+ZG10765,Nevada,5678.050167,Yes,Bachelor,F,76,Personal Auto,364.8
+GA86186,Oregon,3230.576665,Yes,College,M,81,Special Auto,207.75186
+IS63925,Arizona,7805.31287,Yes,College,F,106,Personal Auto,508.8
+VV82891,Washington,4462.997006,Yes,Bachelor,F,73,Personal Auto,350.4
+JX50334,California,2004.350666,Yes,College,F,66,Corporate Auto,316.8
+KH58171,California,2551.226692,Yes,Master,M,63,Personal Auto,392.235698
+CJ51511,Arizona,13466.92071,Yes,High School or Below,F,119,Corporate Auto,571.2
+UH79028,Nevada,5780.182197,Yes,High School or Below,M,74,Personal Auto,787.993313
+MS46793,Oregon,2393.915369,Yes,College,M,70,Personal Auto,425.266308
+BB41401,Arizona,6005.214792,Yes,High School or Below,M,76,Personal Auto,364.8
+JH58282,California,7200.664877,Yes,College,F,66,Personal Auto,316.8
+MP95255,California,3919.366722,Yes,High School or Below,F,97,Personal Auto,558.099357
+LB59405,California,5979.724161,Yes,High School or Below,F,76,Personal Auto,547.2
+NQ67659,Nevada,33473.34946,Yes,Bachelor,F,106,Personal Auto,508.8
+NK27819,Arizona,5926.729379,Yes,College,M,96,Personal Auto,460.8
+ZJ29643,Washington,6265.343299,Yes,Doctor,F,84,Personal Auto,481.025786
+RA65645,California,8564.768226,Yes,High School or Below,M,107,Personal Auto,178.006524
+ZE62067,Arizona,8509.850887,Yes,Master,M,74,Corporate Auto,523.888845
+DT82702,Arizona,7200.664877,Yes,College,F,66,Personal Auto,316.8
+JH91579,Oregon,6846.150323,Yes,Bachelor,F,95,Personal Auto,456.0
+MO48960,California,6265.343299,Yes,Doctor,F,84,Personal Auto,481.025786
+WF44706,Oregon,6005.214792,Yes,High School or Below,M,76,Personal Auto,364.8
+NN87570,Oregon,6057.07208,Yes,Bachelor,M,83,Corporate Auto,398.4
+LV57595,California,5181.620895,Yes,Master,F,64,Corporate Auto,307.2
+LZ35469,California,2582.408525,Yes,Bachelor,F,64,Personal Auto,201.455005
+WC22220,Arizona,2616.613903,Yes,College,M,66,Corporate Auto,316.8
+SL98898,Nevada,9048.983447,Yes,High School or Below,M,119,Personal Auto,571.2
+TL44525,California,2619.337376,Yes,Bachelor,M,66,Corporate Auto,225.578841
+XP47431,Arizona,5470.060561,Yes,Bachelor,F,138,Personal Auto,702.990032
+ZH93283,Arizona,6005.847375,Yes,College,M,86,Personal Auto,412.8
+LB19360,Nevada,4170.687348,Yes,Master,F,107,Personal Auto,513.6
+ZL73902,Nevada,3265.156348,Yes,Bachelor,F,82,Personal Auto,393.6
+TN79733,Oregon,16468.22079,Yes,High School or Below,F,63,Personal Auto,685.12694
+HA72996,Nevada,4349.30875,Yes,College,F,108,Corporate Auto,112.660916
+PA28328,California,3861.486269,Yes,College,F,95,Corporate Auto,281.110788
+MT23134,Oregon,5325.724541,Yes,High School or Below,M,73,Personal Auto,496.474767
+CR92802,California,2725.356404,Yes,Master,F,69,Special Auto,56.60333
+CJ81799,Oregon,7462.926263,Yes,College,F,93,Personal Auto,7.345946
+CI95726,Nevada,3644.833554,Yes,High School or Below,F,90,Personal Auto,432.0
+FB77856,Nevada,3873.647046,Yes,College,M,105,Personal Auto,701.708239
+YH23384,Arizona,24127.50402,Yes,Bachelor,M,71,Personal Auto,511.2
+AB96670,California,2393.915369,Yes,College,M,70,Personal Auto,425.266308
+TD86744,Arizona,34611.37896,Yes,High School or Below,F,109,Personal Auto,523.2
+SO54368,Oregon,4686.469674,Yes,College,M,118,Personal Auto,566.4
+IO14680,Oregon,8838.085637,Yes,Bachelor,M,114,Corporate Auto,133.425609
+UH62254,Oregon,21423.63723,Yes,Bachelor,M,65,Personal Auto,312.0
+XW63353,Oregon,6689.022728,Yes,High School or Below,M,84,Personal Auto,599.000883
+WY57101,Arizona,4014.453113,Yes,Doctor,F,99,Personal Auto,475.2
+KU29408,Washington,9075.768214,Yes,Master,M,116,Corporate Auto,158.077504
+MM90239,Oregon,6369.262355,Yes,High School or Below,M,83,Personal Auto,398.4
+QT90140,Arizona,5332.462694,Yes,Doctor,F,66,Personal Auto,309.577946
+KR89806,Oregon,16468.22079,Yes,High School or Below,F,63,Personal Auto,685.12694
+FQ24929,Oregon,5479.555081,Yes,Master,M,68,Personal Auto,326.4
+YC69616,Arizona,2719.506996,Yes,College,F,72,Personal Auto,345.6
+BQ32117,California,12731.95161,Yes,Doctor,M,105,Personal Auto,504.0
+CJ81391,Oregon,7582.113842,Yes,College,M,64,Personal Auto,268.471802
+UK79109,California,9095.049868,Yes,College,M,116,Corporate Auto,556.8
+DS34823,Arizona,4250.282624,Yes,High School or Below,F,61,Personal Auto,292.8
+PK87824,California,3096.511217,Yes,College,F,79,Corporate Auto,379.2
+XV84099,Arizona,5504.139033,Yes,Bachelor,F,73,Corporate Auto,350.4
+ZV43428,Arizona,27789.69235,Yes,Bachelor,F,89,Special Auto,395.729716
+QO56662,Arizona,2551.226692,Yes,Master,M,63,Personal Auto,392.235698
+FL55134,Nevada,10408.96865,Yes,High School or Below,M,101,Personal Auto,523.815839
+CX34236,Oregon,9095.049868,Yes,College,M,116,Personal Auto,556.8
+CE11667,Oregon,7582.113842,Yes,College,M,64,Corporate Auto,268.471802
+DG30586,Oregon,2867.312197,Yes,Bachelor,F,78,Personal Auto,374.4
+EC28314,California,4984.618655,Yes,Bachelor,M,62,Personal Auto,80.73124
+RH72839,Nevada,4669.22664,Yes,High School or Below,F,116,Personal Auto,556.8
+KS89479,Oregon,9095.049868,Yes,College,M,116,Personal Auto,556.8
+TF67147,Oregon,2248.449633,Yes,Bachelor,F,63,Personal Auto,347.857619
+XI52305,California,4984.618655,Yes,Bachelor,M,62,Personal Auto,80.73124
+PU73501,Arizona,8622.835375,Yes,Bachelor,M,73,Personal Auto,350.4
+VF72557,Oregon,4772.943848,Yes,High School or Below,M,133,Personal Auto,638.4
+KU85991,California,2592.437797,Yes,High School or Below,M,65,Corporate Auto,312.0
+LZ19268,California,11638.89947,Yes,College,F,102,Personal Auto,489.6
+VM66678,Oregon,14024.35839,Yes,High School or Below,F,115,Personal Auto,256.43803
+LH91968,Oregon,8838.085637,Yes,Bachelor,M,114,Corporate Auto,133.425609
+OR78439,Arizona,8658.863813,Yes,College,M,109,Corporate Auto,400.181882
+XB27698,Oregon,8622.835375,Yes,Bachelor,M,73,Personal Auto,350.4
+CX34236,Oregon,9095.049868,Yes,College,M,116,Personal Auto,556.8
+FB84235,Oregon,5498.940679,Yes,College,M,73,Personal Auto,350.4
+AG47947,Washington,14024.35839,Yes,High School or Below,F,115,Personal Auto,256.43803
+GK67747,Washington,4386.277558,Yes,College,M,67,Special Auto,321.6
+FU51754,Arizona,5568.947534,Yes,High School or Below,M,79,Personal Auto,407.440238
+SY86059,California,3731.504584,Yes,High School or Below,F,96,Corporate Auto,460.8
+SB66770,Arizona,14435.67365,Yes,Master,M,119,Corporate Auto,109.906628
+ZU74482,Oregon,7507.455372,Yes,College,M,64,Personal Auto,231.201886
+ZU30804,California,5498.940679,Yes,College,M,73,Personal Auto,350.4
+AA35519,Arizona,8002.308333,Yes,College,F,107,Personal Auto,513.6
+OB49075,Arizona,4458.113369,Yes,Bachelor,M,65,Personal Auto,312.0
+UV86903,California,4462.997006,Yes,Bachelor,F,73,Personal Auto,350.4
+SE15781,California,2396.219292,Yes,Bachelor,F,66,Corporate Auto,433.160284
+LA14484,Nevada,2227.072755,Yes,High School or Below,M,61,Special Auto,292.8
+SE72928,California,9075.768214,Yes,Master,M,116,Personal Auto,158.077504
+DW96592,California,8044.872393,Yes,Bachelor,M,67,Personal Auto,284.000172
+UQ30615,California,7582.113842,Yes,College,M,64,Corporate Auto,268.471802
+QE13586,California,6366.225775,Yes,High School or Below,M,80,Personal Auto,384.0
+FR12423,Oregon,24127.50402,Yes,Bachelor,M,71,Personal Auto,511.2
+OY95739,Nevada,12298.6863,Yes,High School or Below,M,113,Corporate Auto,542.4
+YC80498,California,4770.550911,Yes,College,F,65,Personal Auto,362.774545
+ZL37444,California,10972.06778,Yes,Doctor,M,137,Personal Auto,657.6
+BD53342,Washington,3096.511217,Yes,College,F,79,Personal Auto,379.2
+LK90215,Oregon,2647.519741,Yes,College,M,69,Personal Auto,300.056383
+NB54665,Arizona,2514.59196,Yes,High School or Below,F,65,Corporate Auto,156.124914
+UV89077,Oregon,11638.89947,Yes,College,F,102,Personal Auto,489.6
+VQ82774,California,16301.9676,Yes,Master,F,85,Personal Auto,574.024018
+EP46328,California,5555.830205,Yes,Bachelor,M,72,Personal Auto,471.443077
+WG39961,Oregon,3919.366722,Yes,High School or Below,F,97,Personal Auto,558.099357
+EM78211,Oregon,2659.70565,Yes,College,F,87,Special Auto,420.041981
+IW70308,Oregon,8257.666512,Yes,Bachelor,F,73,Personal Auto,424.330166
+VP57785,Oregon,4770.550911,Yes,College,F,65,Personal Auto,362.774545
+DX65548,Arizona,4834.710493,Yes,College,F,66,Personal Auto,316.8
+AM26717,California,3123.080994,Yes,Bachelor,M,101,Personal Auto,960.115399
+IJ21010,Arizona,5015.009472,Yes,Bachelor,F,130,Personal Auto,624.0
+RU94434,Oregon,12157.32992,Yes,High School or Below,M,103,Personal Auto,494.4
+RN48574,California,6273.911874,Yes,College,F,86,Corporate Auto,412.8
+CX22458,California,9075.768214,Yes,Master,M,116,Personal Auto,158.077504
+XY36764,California,2771.045031,Yes,College,F,71,Personal Auto,18.918935
+LC59148,Washington,5597.12496,Yes,High School or Below,F,139,Personal Auto,667.2
+TY59231,California,5015.009472,Yes,Bachelor,F,130,Personal Auto,624.0
+BK76107,Oregon,14024.35839,Yes,High School or Below,F,115,Personal Auto,256.43803
+TW94555,Nevada,5389.499465,Yes,College,M,136,Personal Auto,57.712985
+ND68993,Nevada,33473.34946,Yes,Bachelor,F,106,Personal Auto,508.8
+WL40338,California,5107.163002,Yes,Bachelor,F,65,Personal Auto,288.572108
+VB69838,Oregon,41787.90343,Yes,High School or Below,F,119,Personal Auto,571.2
+WW87934,Arizona,8257.666512,Yes,Bachelor,F,73,Personal Auto,424.330166
+QX84402,California,25464.82059,Yes,College,F,97,Corporate Auto,465.6
+XG64081,Arizona,2759.978287,Yes,Bachelor,M,69,Personal Auto,331.2
+IE85867,Arizona,41787.90343,Yes,High School or Below,F,119,Personal Auto,571.2
+BW94308,Washington,20096.89337,Yes,High School or Below,F,71,Personal Auto,379.029102
+LS59637,Arizona,2719.506996,Yes,College,F,72,Corporate Auto,345.6
+SZ56338,Oregon,5597.12496,Yes,High School or Below,F,139,Personal Auto,667.2
+PI47776,Oregon,2530.705137,Yes,Bachelor,F,63,Corporate Auto,61.769564
+UP80657,Washington,2674.730716,Yes,College,M,69,Corporate Auto,331.2
+KV56995,Nevada,3954.344534,Yes,Bachelor,M,103,Personal Auto,535.080276
+PG67485,Nevada,9048.983447,Yes,High School or Below,M,119,Personal Auto,571.2
+HX90683,California,2472.469209,Yes,College,F,62,Personal Auto,208.598246
+LQ28707,Oregon,22658.53652,Yes,Bachelor,M,67,Personal Auto,404.817249
+YL74911,California,8714.922135,Yes,College,F,118,Personal Auto,566.4
+PO90615,Arizona,2491.257604,Yes,High School or Below,F,65,Personal Auto,329.206567
+ST96866,Washington,3123.080994,Yes,Bachelor,M,101,Special Auto,960.115399
+AU77281,Oregon,2472.469209,Yes,College,F,62,Personal Auto,208.598246
+KY55245,California,5169.49937,Yes,High School or Below,M,73,Personal Auto,350.4
+QO77034,California,3567.503755,Yes,Bachelor,M,102,Personal Auto,660.430456
+PQ72803,Washington,2886.451602,Yes,High School or Below,F,78,Personal Auto,486.278557
+ZF73834,California,2582.408525,Yes,Bachelor,F,64,Personal Auto,201.455005
+XW98867,Oregon,12298.6863,Yes,High School or Below,M,113,Personal Auto,542.4
+LN26837,California,2592.437797,Yes,High School or Below,M,65,Personal Auto,312.0
+JP12645,Arizona,12036.62051,Yes,Bachelor,M,104,Personal Auto,499.2
+SJ95423,Arizona,8819.018934,Yes,High School or Below,M,110,Corporate Auto,528.0
+BO87401,Nevada,8714.922135,Yes,College,F,118,Personal Auto,566.4
+TZ19823,California,3265.156348,Yes,Bachelor,F,82,Personal Auto,393.6
+AY19539,California,6005.847375,Yes,College,M,86,Personal Auto,412.8
+FR15853,Nevada,6366.225775,Yes,High School or Below,M,80,Corporate Auto,384.0
+JA93297,California,22658.53652,Yes,Bachelor,M,67,Personal Auto,404.817249
+UA94723,Oregon,4428.031583,Yes,High School or Below,F,110,Personal Auto,303.872752
+DS34823,Arizona,4250.282624,Yes,High School or Below,F,61,Personal Auto,292.8
+PT34656,California,5380.898636,Yes,College,F,67,Personal Auto,321.6
+OG17756,Arizona,4904.894731,Yes,College,F,139,Personal Auto,667.2
+TG67664,California,2659.70565,Yes,College,F,87,Personal Auto,420.041981
+CQ72935,Arizona,4974.801539,Yes,Bachelor,M,65,Personal Auto,467.803638
+FY32213,California,5595.389905,Yes,High School or Below,F,71,Personal Auto,340.8
+KG23128,Oregon,6057.07208,Yes,Bachelor,M,83,Personal Auto,398.4
+XZ87318,Oregon,5380.898636,Yes,College,F,67,Corporate Auto,321.6
+VI14730,Oregon,8382.630118,Yes,High School or Below,M,117,Personal Auto,561.6
+TD90177,Oregon,2647.519741,Yes,College,M,69,Personal Auto,300.056383
+YQ53901,Washington,5246.278375,Yes,Bachelor,F,66,Personal Auto,456.702735
+ZG82127,California,12741.84754,Yes,Bachelor,F,106,Corporate Auto,419.365958
+BV36386,California,4282.947971,Yes,College,F,109,Personal Auto,166.937747
+EI71732,Oregon,6265.343299,Yes,Doctor,F,84,Personal Auto,481.025786
+KM63956,California,13024.13012,Yes,Master,M,125,Corporate Auto,900.0
+TW91179,Oregon,3861.486269,Yes,College,F,95,Corporate Auto,281.110788
+RA91280,Arizona,3436.134281,Yes,Doctor,M,88,Personal Auto,91.834668
+CN22369,California,2538.62632,Yes,Bachelor,M,71,Special Auto,340.8
+QZ24527,California,33473.34946,Yes,Bachelor,F,106,Personal Auto,508.8
+DB79694,Arizona,5979.724161,Yes,High School or Below,F,76,Corporate Auto,547.2
+EM78211,Oregon,2659.70565,Yes,College,F,87,Special Auto,420.041981
+KH81863,Oregon,4605.036646,Yes,College,F,63,Corporate Auto,302.4
+UQ67668,Nevada,5639.941974,Yes,High School or Below,M,70,Personal Auto,425.800112
+PX86841,Arizona,6521.368813,Yes,College,F,82,Special Auto,393.6
+XD81935,Oregon,5107.163002,Yes,Bachelor,F,65,Personal Auto,288.572108
+KZ11847,California,5096.673223,Yes,Master,F,65,Personal Auto,312.0
+XR52852,Oregon,2004.350666,Yes,College,F,66,Special Auto,316.8
+DY34638,Oregon,13466.92071,Yes,High School or Below,F,119,Personal Auto,571.2
+QW40898,Arizona,2722.210707,Yes,College,F,71,Personal Auto,398.502948
+VW70435,Oregon,4929.549699,Yes,Bachelor,M,63,Personal Auto,351.270869
+IC94434,California,8257.666512,Yes,Bachelor,F,73,Corporate Auto,424.330166
+UN97379,Oregon,2538.62632,Yes,Bachelor,M,71,Corporate Auto,340.8
+SK32629,California,4904.894731,Yes,College,F,139,Personal Auto,667.2
+RN82884,Arizona,4282.947971,Yes,College,F,109,Personal Auto,166.937747
+XL58577,California,12168.74492,Yes,Bachelor,M,115,Personal Auto,828.0
+ST27958,Washington,4386.277558,Yes,College,M,67,Personal Auto,321.6
+XC15133,Nevada,2574.020376,Yes,Master,F,65,Personal Auto,42.689135
+NE16405,California,2582.408525,Yes,Bachelor,F,64,Personal Auto,201.455005
+LC90366,Nevada,16473.16905,Yes,Bachelor,M,106,Personal Auto,508.8
+HX55735,Nevada,4462.997006,Yes,Bachelor,F,73,Personal Auto,350.4
+JF25129,California,8509.850887,Yes,Master,M,74,Personal Auto,523.888845
+KU13616,California,11315.20373,Yes,Bachelor,F,101,Personal Auto,484.8
+LJ15849,Arizona,3554.845264,Yes,Master,F,88,Personal Auto,55.510526
+XS98744,Oregon,5096.673223,Yes,Master,F,65,Special Auto,312.0
+YB96664,Washington,4974.801539,Yes,Bachelor,M,65,Corporate Auto,467.803638
+XO92596,California,6005.847375,Yes,College,M,86,Personal Auto,412.8
+EI10204,Oregon,15114.40241,Yes,High School or Below,F,100,Personal Auto,480.0
+UQ73252,Arizona,4636.54647,Yes,College,M,66,Personal Auto,316.8
+OU60143,Oregon,3939.00637,Yes,Bachelor,F,99,Corporate Auto,882.871945
+UA73107,California,2538.62632,Yes,Bachelor,M,71,Corporate Auto,340.8
+MB69535,Washington,9657.579498,Yes,High School or Below,M,131,Corporate Auto,628.8
+PA16884,California,4118.588554,Yes,Bachelor,F,103,Personal Auto,494.4
+YX35990,California,5479.555081,Yes,Master,M,68,Corporate Auto,326.4
+UG48681,Nevada,8044.872393,Yes,Bachelor,M,67,Personal Auto,284.000172
+SM10254,Oregon,4726.869327,Yes,Bachelor,F,124,Personal Auto,839.348464
+FB80807,Oregon,5528.212807,Yes,Bachelor,M,72,Personal Auto,345.6
+LQ76410,Arizona,3230.576665,Yes,College,M,81,Special Auto,207.75186
+TX13297,California,2396.219292,Yes,Bachelor,F,66,Corporate Auto,433.160284
+XC77244,Oregon,7285.030983,Yes,High School or Below,M,61,Personal Auto,386.031248
+CD48033,Oregon,12731.95161,Yes,Doctor,M,105,Personal Auto,504.0
+GQ57207,California,2359.423599,Yes,Bachelor,F,63,Personal Auto,352.394515
+GE45663,Arizona,5217.513287,Yes,Bachelor,F,66,Personal Auto,261.930545
+PV55726,Oregon,4170.687348,Yes,Master,F,107,Personal Auto,513.6
+KT97561,Arizona,8382.630118,Yes,High School or Below,M,117,Personal Auto,561.6
+IA78643,Washington,8007.399376,Yes,High School or Below,F,112,Personal Auto,537.6
+VM85856,Oregon,2574.020376,Yes,Master,F,65,Personal Auto,42.689135
+WM95454,California,2867.312197,Yes,Bachelor,F,78,Personal Auto,374.4
+KI75855,Oregon,2551.226692,Yes,Master,M,63,Personal Auto,392.235698
+BD77090,Washington,8609.158215,Yes,Bachelor,F,107,Personal Auto,289.040734
+MD45928,Arizona,13770.97618,Yes,High School or Below,F,116,Personal Auto,556.8
+EC13382,Oregon,11981.98481,Yes,Master,F,62,Corporate Auto,257.248789
+TG68823,Arizona,5318.89664,Yes,Bachelor,F,67,Personal Auto,321.6
+KN25556,Arizona,7200.664877,Yes,College,F,66,Personal Auto,316.8
+JG41490,Arizona,2396.219292,Yes,Bachelor,F,66,Corporate Auto,433.160284
+YC67208,California,2227.072755,Yes,High School or Below,M,61,Personal Auto,292.8
+JA60749,Oregon,9035.671134,Yes,High School or Below,F,113,Personal Auto,542.4
+DY69629,Oregon,3096.511217,Yes,College,F,79,Corporate Auto,379.2
+QK24293,Oregon,6265.343299,Yes,Doctor,F,84,Corporate Auto,481.025786
+YY71144,Oregon,8717.049833,Yes,College,M,74,Personal Auto,355.2
+JW24212,Oregon,3123.080994,Yes,Bachelor,M,101,Personal Auto,960.115399
+YQ58965,California,2867.312197,Yes,Bachelor,F,78,Personal Auto,374.4
+DP77737,Oregon,15114.40241,Yes,High School or Below,F,100,Personal Auto,480.0
+ON67674,California,2771.045031,Yes,College,F,71,Personal Auto,18.918935
+OZ64384,Oregon,8609.158215,Yes,Bachelor,F,107,Personal Auto,289.040734
+BL79888,Oregon,34611.37896,Yes,High School or Below,F,109,Personal Auto,523.2
+AE90216,California,4974.801539,Yes,Bachelor,M,65,Personal Auto,467.803638
+FP17993,Arizona,5504.139033,Yes,Bachelor,F,73,Personal Auto,350.4
+GE58317,Arizona,4834.710493,Yes,College,F,66,Personal Auto,316.8
+GS76685,California,10408.96865,Yes,High School or Below,M,101,Corporate Auto,523.815839
+KR25511,Washington,6005.214792,Yes,High School or Below,M,76,Corporate Auto,364.8
+PC80039,Oregon,2359.423599,Yes,Bachelor,F,63,Personal Auto,352.394515
+IJ26642,Nevada,5107.163002,Yes,Bachelor,F,65,Personal Auto,288.572108
+ZU93025,Oregon,2771.045031,Yes,College,F,71,Personal Auto,18.918935
+FP39090,Oregon,24127.50402,Yes,Bachelor,M,71,Special Auto,511.2
+EP34249,Oregon,13869.92705,Yes,College,M,118,Corporate Auto,612.300581
+EM27919,California,4458.113369,Yes,Bachelor,M,65,Personal Auto,312.0
+TS76653,Nevada,9031.214859,Yes,Master,F,122,Personal Auto,650.52179
+MM27192,Oregon,11981.98481,Yes,Master,F,62,Personal Auto,257.248789
+MM44301,California,7805.31287,Yes,College,F,106,Corporate Auto,508.8
+VN27419,Oregon,10083.48688,Yes,High School or Below,F,90,Personal Auto,571.479602
+VW39046,Nevada,3873.647046,Yes,College,M,105,Personal Auto,701.708239
+EW17514,California,14435.67365,Yes,Master,M,119,Personal Auto,109.906628
+FV92759,Oregon,2004.350666,Yes,College,F,66,Personal Auto,316.8
+FP59138,Oregon,13024.13012,Yes,Master,M,125,Personal Auto,900.0
+AE23906,Arizona,9816.528302,Yes,College,M,62,Personal Auto,128.969729
+WF98532,California,3123.080994,Yes,Bachelor,M,101,Personal Auto,960.115399
+VM84548,Washington,8819.018934,Yes,High School or Below,M,110,Personal Auto,528.0
+GU82757,California,4376.363592,Yes,Bachelor,F,111,Corporate Auto,60.036683
+BG30513,California,25464.82059,Yes,College,F,97,Personal Auto,465.6
+VX67206,Oregon,27789.69235,Yes,Bachelor,F,89,Corporate Auto,395.729716
+JA55700,California,3933.813993,Yes,High School or Below,M,103,Personal Auto,674.973614
+HL97125,Nevada,4669.22664,Yes,High School or Below,F,116,Personal Auto,556.8
+UR42360,California,16979.79757,Yes,Bachelor,M,73,Personal Auto,525.6
+SB44003,Arizona,10484.91535,Yes,College,F,89,Personal Auto,49.451117
+VH85817,California,5780.182197,Yes,High School or Below,M,74,Personal Auto,787.993313
+DX70966,Nevada,2771.045031,Yes,College,F,71,Personal Auto,18.918935
+CL73599,Arizona,8609.158215,Yes,Bachelor,F,107,Personal Auto,289.040734
+DY87989,Oregon,24127.50402,Yes,Bachelor,M,71,Corporate Auto,511.2
+JU55710,Oregon,3746.751625,Yes,College,F,94,Personal Auto,19.575683
+WG15841,California,2810.464447,Yes,Bachelor,M,71,Personal Auto,340.8
+KC75958,California,16468.22079,Yes,High School or Below,F,63,Personal Auto,685.12694
+KW52549,Arizona,27789.69235,Yes,Bachelor,F,89,Personal Auto,395.729716
+HA56608,California,13727.79972,Yes,College,M,126,Special Auto,604.8
+DI30528,California,2725.356404,Yes,Master,F,69,Personal Auto,56.60333
+OD89873,Arizona,8044.872393,Yes,Bachelor,M,67,Corporate Auto,284.000172
+WX48434,Arizona,4270.034394,Yes,College,M,122,Corporate Auto,725.870693
+WK99918,Oregon,5073.282126,Yes,Doctor,M,125,Personal Auto,600.0
+DC78147,Arizona,13727.79972,Yes,College,M,126,Personal Auto,604.8
+RM93459,California,17497.52201,Yes,College,M,73,Personal Auto,350.4
+BS26376,California,7519.133631,Yes,High School or Below,M,95,Corporate Auto,185.355353
+RJ40995,Arizona,2491.317024,Yes,Doctor,M,62,Personal Auto,67.530904
+TZ71391,Oregon,8509.850887,Yes,Master,M,74,Personal Auto,523.888845
+ER29107,Oregon,6369.262355,Yes,High School or Below,M,83,Personal Auto,398.4
+VC64410,Arizona,2491.257604,Yes,High School or Below,F,65,Personal Auto,329.206567
+YY63521,Arizona,6047.02516,Yes,College,M,76,Personal Auto,364.8
+QL35310,Nevada,2725.356404,Yes,Master,F,69,Corporate Auto,56.60333
+EV19512,Nevada,16301.9676,Yes,Master,F,85,Personal Auto,574.024018
+CQ72935,Arizona,4974.801539,Yes,Bachelor,M,65,Personal Auto,467.803638
+WG15841,California,2810.464447,Yes,Bachelor,M,71,Personal Auto,340.8
+JF36291,California,3873.647046,Yes,College,M,105,Personal Auto,701.708239
+AR47849,Nevada,5015.009472,Yes,Bachelor,F,130,Personal Auto,624.0
+ZR22245,Washington,4605.036646,Yes,College,F,63,Personal Auto,302.4
+WC52068,Oregon,8092.87696,Yes,College,M,102,Corporate Auto,369.614729
+DP13082,California,23594.6802,Yes,Bachelor,M,66,Personal Auto,86.461582
+UG37492,California,4362.931238,Yes,College,M,110,Personal Auto,528.0
+BA38428,Arizona,5639.941974,Yes,High School or Below,M,70,Corporate Auto,425.800112
+YE70791,California,5169.49937,Yes,High School or Below,M,73,Personal Auto,350.4
+KG85675,Nevada,4726.869327,Yes,Bachelor,F,124,Personal Auto,839.348464
+RD15786,Oregon,2300.691547,Yes,Bachelor,M,63,Personal Auto,302.4
+XG44587,Arizona,5757.442258,Yes,Master,M,72,Personal Auto,174.041566
+GS76685,California,10408.96865,Yes,High School or Below,M,101,Corporate Auto,523.815839
+RL21492,Arizona,4984.618655,Yes,Bachelor,M,62,Corporate Auto,80.73124
+IU14618,Oregon,5838.89915,Yes,High School or Below,M,73,Personal Auto,281.295903
+TU15769,Washington,22658.53652,Yes,Bachelor,M,67,Personal Auto,404.817249
+ZZ49347,Oregon,2592.437797,Yes,High School or Below,M,65,Personal Auto,312.0
+VW58299,California,12168.74492,Yes,Bachelor,M,115,Personal Auto,828.0
+SK12752,California,4462.997006,Yes,Bachelor,F,73,Corporate Auto,350.4
+BD89564,Nevada,5989.773931,Yes,College,M,154,Personal Auto,739.2
+BL89983,California,9035.671134,Yes,High School or Below,F,113,Special Auto,542.4
+RH71877,Arizona,4770.550911,Yes,College,F,65,Personal Auto,362.774545
+VO25938,Oregon,8382.478392,Yes,Bachelor,M,71,Personal Auto,791.878042
+BJ82316,Oregon,12036.62051,Yes,Bachelor,M,104,Corporate Auto,499.2
+SR49919,Arizona,10656.88195,Yes,Bachelor,F,88,Personal Auto,631.743039
+YC67208,California,2227.072755,Yes,High School or Below,M,61,Personal Auto,292.8
+AA56476,Arizona,5595.389905,Yes,High School or Below,F,71,Corporate Auto,340.8
+XP47431,Arizona,5470.060561,Yes,Bachelor,F,138,Personal Auto,702.990032
+MX50302,Oregon,2619.337376,Yes,Bachelor,M,66,Special Auto,225.578841
+XE66367,Oregon,7519.133631,Yes,High School or Below,M,95,Special Auto,185.355353
+DX91392,California,5780.182197,Yes,High School or Below,M,74,Personal Auto,787.993313
+XL44677,California,2300.691547,Yes,Bachelor,M,63,Personal Auto,302.4
+ZF54421,California,6369.262355,Yes,High School or Below,M,83,Personal Auto,398.4
+OI80614,California,6689.022728,Yes,High School or Below,M,84,Personal Auto,599.000883
+YM20358,Oregon,16979.79757,Yes,Bachelor,M,73,Personal Auto,525.6
+NB27041,Arizona,9035.671134,Yes,High School or Below,F,113,Corporate Auto,542.4
+JZ61928,California,5498.940679,Yes,College,M,73,Corporate Auto,350.4
+OS75351,Oregon,2393.915369,Yes,College,M,70,Personal Auto,425.266308
+CP27565,Oregon,12036.62051,Yes,Bachelor,M,104,Special Auto,499.2
+PW31239,Oregon,4282.947971,Yes,College,F,109,Personal Auto,166.937747
+WY97929,Arizona,8717.049833,Yes,College,M,74,Special Auto,355.2
+FP11777,California,10972.06778,Yes,Doctor,M,137,Corporate Auto,657.6
+RV92809,California,5498.940679,Yes,College,M,73,Personal Auto,350.4
+DA20472,California,8564.768226,Yes,High School or Below,M,107,Personal Auto,178.006524
+DJ52170,California,5639.941974,Yes,High School or Below,M,70,Special Auto,425.800112
+IS30295,Arizona,14635.45158,Yes,Bachelor,F,139,Personal Auto,667.2
+HU22390,California,5389.499465,Yes,College,M,136,Corporate Auto,57.712985
+JC37131,Arizona,12298.6863,Yes,High School or Below,M,113,Special Auto,542.4
+LU86185,California,9031.214859,Yes,Master,F,122,Corporate Auto,650.52179
+SD21312,Nevada,5989.773931,Yes,College,M,154,Personal Auto,739.2
+DA73502,Oregon,2619.337376,Yes,Bachelor,M,66,Personal Auto,225.578841
+GR53936,Oregon,5246.278375,Yes,Bachelor,F,66,Corporate Auto,456.702735
+UT61518,California,8382.478392,Yes,Bachelor,M,71,Personal Auto,791.878042
+GJ59592,California,5318.89664,Yes,Bachelor,F,67,Corporate Auto,321.6
+ZU25563,California,2659.70565,Yes,College,F,87,Personal Auto,420.041981
+PU88199,Oregon,8819.018934,Yes,High School or Below,M,110,Corporate Auto,528.0
+YT74573,California,13727.79972,Yes,College,M,126,Personal Auto,604.8
+FI20423,Arizona,14024.35839,Yes,High School or Below,F,115,Special Auto,256.43803
+PD32854,Arizona,15114.40241,Yes,High School or Below,F,100,Personal Auto,480.0
+YH23384,Arizona,24127.50402,Yes,Bachelor,M,71,Personal Auto,511.2
+BX70848,Washington,13727.79972,Yes,College,M,126,Personal Auto,604.8
+MR84659,Oregon,10208.92761,Yes,College,F,129,Personal Auto,619.2
+OQ61223,California,17497.52201,Yes,College,M,73,Personal Auto,350.4
+QN30162,Oregon,11315.20373,Yes,Bachelor,F,101,Special Auto,484.8
+ZB87718,Arizona,8714.922135,Yes,College,F,118,Personal Auto,566.4
+PV77228,Arizona,3230.576665,Yes,College,M,81,Corporate Auto,207.75186
+CD88896,Nevada,2514.59196,Yes,High School or Below,F,65,Corporate Auto,156.124914
+DP33625,Arizona,8092.87696,Yes,College,M,102,Personal Auto,369.614729
+VE87035,Oregon,8382.478392,Yes,Bachelor,M,71,Personal Auto,791.878042
+ZJ22033,Washington,2647.519741,Yes,College,M,69,Corporate Auto,300.056383
+QV40364,California,15114.40241,Yes,High School or Below,F,100,Personal Auto,480.0
+UA94723,Oregon,4428.031583,Yes,High School or Below,F,110,Personal Auto,303.872752
+SB64064,Nevada,2396.219292,Yes,Bachelor,F,66,Personal Auto,433.160284
+CS26667,Washington,22332.43946,Yes,College,M,97,Special Auto,484.013411
+UI55951,California,5548.031892,Yes,Bachelor,M,69,Personal Auto,331.2
+TI61458,California,27789.69235,Yes,Bachelor,F,89,Personal Auto,395.729716
+EW73451,Arizona,2592.437797,Yes,High School or Below,M,65,Personal Auto,312.0
+XS22323,Arizona,6005.214792,Yes,High School or Below,M,76,Personal Auto,364.8
+RD28560,Washington,12741.84754,Yes,Bachelor,F,106,Corporate Auto,419.365958
+WM36886,California,5757.442258,Yes,Master,M,72,Corporate Auto,174.041566
+DG31826,California,4984.618655,Yes,Bachelor,M,62,Corporate Auto,80.73124
+UM39817,Oregon,8257.666512,Yes,Bachelor,F,73,Personal Auto,424.330166
+MF53477,California,3600.934326,Yes,High School or Below,F,101,Corporate Auto,694.598288
+HV50891,Nevada,3528.044252,Yes,Doctor,M,92,Personal Auto,441.6
+VF96109,Oregon,8819.018934,Yes,High School or Below,M,110,Personal Auto,528.0
+IX85835,Nevada,5246.278375,Yes,Bachelor,F,66,Personal Auto,456.702735
+ST65635,Arizona,2719.506996,Yes,College,F,72,Corporate Auto,345.6
+MM44301,California,7805.31287,Yes,College,F,106,Corporate Auto,508.8
+SQ36805,Oregon,2395.57,Yes,Doctor,F,63,Personal Auto,333.696228
+OH55411,California,4626.801093,Yes,Master,F,114,Corporate Auto,547.2
+VD62056,Arizona,4669.22664,Yes,High School or Below,F,116,Personal Auto,556.8
+HI74419,Washington,8092.87696,Yes,College,M,102,Personal Auto,369.614729
+UI36374,Oregon,5470.060561,Yes,Bachelor,F,138,Corporate Auto,702.990032
+DC78147,Arizona,13727.79972,Yes,College,M,126,Personal Auto,604.8
+YK60829,Oregon,20096.89337,Yes,High School or Below,F,71,Corporate Auto,379.029102
+HH23204,California,2395.57,Yes,Doctor,F,63,Personal Auto,333.696228
+KW59167,Oregon,6521.368813,Yes,College,F,82,Personal Auto,393.6
+IH20118,Oregon,5169.49937,Yes,High School or Below,M,73,Personal Auto,350.4
+HT92952,California,8838.085637,Yes,Bachelor,M,114,Corporate Auto,133.425609
+QQ26855,California,8879.790017,Yes,High School or Below,F,113,Personal Auto,528.20086
+BR44176,California,4669.22664,Yes,High School or Below,F,116,Personal Auto,556.8
+UB17669,Nevada,2359.423599,Yes,Bachelor,F,63,Personal Auto,352.394515
+BR13613,Oregon,6005.847375,Yes,College,M,86,Personal Auto,412.8
+MI62456,Arizona,2867.312197,Yes,Bachelor,F,78,Personal Auto,374.4
+OH15780,California,12280.76661,Yes,College,M,102,Personal Auto,489.6
+KD63998,California,2674.730716,Yes,College,M,69,Personal Auto,331.2
+QD86074,Oregon,9035.671134,Yes,High School or Below,F,113,Corporate Auto,542.4
+FW43809,Oregon,8007.399376,Yes,High School or Below,F,112,Personal Auto,537.6
+RN36393,California,15114.40241,Yes,High School or Below,F,100,Personal Auto,480.0
+XU56756,Oregon,23594.6802,Yes,Bachelor,M,66,Personal Auto,86.461582
+SH93005,California,6005.847375,Yes,College,M,86,Personal Auto,412.8
+ZI47098,California,41787.90343,Yes,High School or Below,F,119,Personal Auto,571.2
+JL15127,Nevada,9816.528302,Yes,College,M,62,Personal Auto,128.969729
+EJ19449,California,2722.210707,Yes,College,F,71,Special Auto,398.502948
+DH93540,Oregon,4650.063763,Yes,College,M,65,Personal Auto,468.0
+RD62882,Arizona,6846.150323,Yes,Bachelor,F,95,Personal Auto,456.0
+WE52979,California,3644.833554,Yes,High School or Below,F,90,Personal Auto,432.0
+HM94328,Arizona,6047.02516,Yes,College,M,76,Corporate Auto,364.8
+OR40901,California,12731.95161,Yes,Doctor,M,105,Corporate Auto,504.0
+LV57595,California,5181.620895,Yes,Master,F,64,Corporate Auto,307.2
+BR77413,Arizona,4686.469674,Yes,College,M,118,Personal Auto,566.4
+RN98239,California,7519.133631,Yes,High School or Below,M,95,Personal Auto,185.355353
+MF18493,California,17497.52201,Yes,College,M,73,Personal Auto,350.4
+AY35539,Oregon,2530.705137,Yes,Bachelor,F,63,Personal Auto,61.769564
+IC80537,California,2580.849899,Yes,College,M,66,Corporate Auto,316.8
+IR73545,Oregon,13727.79972,Yes,College,M,126,Personal Auto,604.8
+PY64219,California,13024.13012,Yes,Master,M,125,Personal Auto,900.0
+QD34785,Arizona,5678.050167,Yes,Bachelor,F,76,Personal Auto,364.8
+KP10993,California,6273.911874,Yes,College,F,86,Personal Auto,412.8
+SQ54906,Oregon,2004.350666,Yes,College,F,66,Personal Auto,316.8
+WP10197,Nevada,3933.813993,Yes,High School or Below,M,103,Personal Auto,674.973614
+QR21417,California,4462.997006,Yes,Bachelor,F,73,Corporate Auto,350.4
+YO58424,Oregon,2580.849899,Yes,College,M,66,Corporate Auto,316.8
+ZG56744,California,5528.212807,Yes,Bachelor,M,72,Personal Auto,345.6
+GL82358,Nevada,2514.59196,Yes,High School or Below,F,65,Corporate Auto,156.124914
+IC11062,Nevada,5597.12496,Yes,High School or Below,F,139,Personal Auto,667.2
+HL35876,Washington,2393.915369,Yes,College,M,70,Personal Auto,425.266308
+ML34366,California,5389.499465,Yes,College,M,136,Personal Auto,57.712985
+TG97744,Oregon,3265.156348,Yes,Bachelor,F,82,Corporate Auto,393.6
+DT35588,Oregon,4330.38602,Yes,College,M,107,Personal Auto,513.6
+HB85743,California,8838.085637,Yes,Bachelor,M,114,Personal Auto,133.425609
+KG53604,Oregon,9816.528302,Yes,College,M,62,Personal Auto,128.969729
+ZG12619,Washington,8257.666512,Yes,Bachelor,F,73,Personal Auto,424.330166
+QQ90441,Nevada,13770.97618,Yes,High School or Below,F,116,Personal Auto,556.8
+QD34785,Arizona,5678.050167,Yes,Bachelor,F,76,Personal Auto,364.8
+GR49281,California,4974.801539,Yes,Bachelor,M,65,Personal Auto,467.803638
+YC45944,Arizona,3885.456401,Yes,College,M,105,Personal Auto,504.0
+JF83834,Oregon,2491.317024,Yes,Doctor,M,62,Corporate Auto,67.530904
+VS73599,Arizona,7019.177186,Yes,College,M,63,Personal Auto,302.4
+JL15127,Nevada,9816.528302,Yes,College,M,62,Personal Auto,128.969729
+AH39293,California,2616.613903,Yes,College,M,66,Personal Auto,316.8
+PR21713,Nevada,5838.89915,Yes,High School or Below,M,73,Personal Auto,281.295903
+GP42026,California,8382.630118,Yes,High School or Below,M,117,Personal Auto,561.6
+ZD59913,Oregon,2491.257604,Yes,High School or Below,F,65,Corporate Auto,329.206567
+EI58541,Washington,2719.506996,Yes,College,F,72,Personal Auto,345.6
+RE46783,California,4118.588554,Yes,Bachelor,F,103,Personal Auto,494.4
+PJ73790,Oregon,3939.00637,Yes,Bachelor,F,99,Special Auto,882.871945
+DO95670,Arizona,5073.282126,Yes,Doctor,M,125,Personal Auto,600.0
+AR47849,Nevada,5015.009472,Yes,Bachelor,F,130,Personal Auto,624.0
+XO22038,California,5217.513287,Yes,Bachelor,F,66,Corporate Auto,261.930545
+FG71665,Arizona,2810.464447,Yes,Bachelor,M,71,Personal Auto,340.8
+QY83498,Oregon,2659.70565,Yes,College,F,87,Personal Auto,420.041981
+TS76653,Nevada,9031.214859,Yes,Master,F,122,Personal Auto,650.52179
+LZ31103,Oregon,2472.469209,Yes,College,F,62,Personal Auto,208.598246
+CN22369,California,2538.62632,Yes,Bachelor,M,71,Special Auto,340.8
+YD74948,Oregon,2472.469209,Yes,College,F,62,Personal Auto,208.598246
+WS53288,Oregon,25464.82059,Yes,College,F,97,Personal Auto,465.6
+PL28709,California,4605.036646,Yes,College,F,63,Personal Auto,302.4
+GS44464,California,3644.833554,Yes,High School or Below,F,90,Personal Auto,432.0
+PA16884,California,4118.588554,Yes,Bachelor,F,103,Personal Auto,494.4
+NN52789,Arizona,3954.344534,Yes,Bachelor,M,103,Personal Auto,535.080276
+QY41855,Arizona,10484.91535,Yes,College,F,89,Personal Auto,49.451117
+WX16395,California,4270.034394,Yes,College,M,122,Personal Auto,725.870693
+AE30506,California,2396.219292,Yes,Bachelor,F,66,Personal Auto,433.160284
+IQ73438,California,5555.830205,Yes,Bachelor,M,72,Personal Auto,471.443077
+CS93971,Arizona,7805.31287,Yes,College,F,106,Personal Auto,508.8
+MR84659,Oregon,10208.92761,Yes,College,F,129,Personal Auto,619.2
+MO48960,California,6265.343299,Yes,Doctor,F,84,Personal Auto,481.025786
+AD38685,California,8658.863813,Yes,College,M,109,Personal Auto,400.181882
+GH35369,California,4386.277558,Yes,College,M,67,Personal Auto,321.6
+LO40410,Oregon,2395.57,Yes,Doctor,F,63,Personal Auto,333.696228
+DV24592,Oregon,2472.469209,Yes,College,F,62,Personal Auto,208.598246
+AU75025,Oregon,4686.469674,Yes,College,M,118,Personal Auto,566.4
+MZ63755,California,14635.45158,Yes,Bachelor,F,139,Personal Auto,667.2
+AB21519,California,3861.486269,Yes,College,F,95,Personal Auto,281.110788
+KR35099,Washington,7507.455372,Yes,College,M,64,Personal Auto,231.201886
+HU41273,Oregon,8564.768226,Yes,High School or Below,M,107,Personal Auto,178.006524
+HL33607,Washington,8717.049833,Yes,College,M,74,Personal Auto,355.2
+XX32359,California,5325.724541,Yes,High School or Below,M,73,Personal Auto,496.474767
+TF67147,Oregon,2248.449633,Yes,Bachelor,F,63,Personal Auto,347.857619
+UR27848,California,17497.52201,Yes,College,M,73,Personal Auto,350.4
+ZQ35017,California,4650.063763,Yes,College,M,65,Personal Auto,468.0
+CV35709,Oregon,14024.35839,Yes,High School or Below,F,115,Corporate Auto,256.43803
+WV57524,Oregon,10208.92761,Yes,College,F,129,Personal Auto,619.2
+SC40169,Oregon,2719.506996,Yes,College,F,72,Personal Auto,345.6
+JW87443,Oregon,6521.368813,Yes,College,F,82,Personal Auto,393.6
+BR76202,California,4626.801093,Yes,Master,F,114,Personal Auto,547.2
+IF30418,California,2574.020376,Yes,Master,F,65,Personal Auto,42.689135
+MO63575,Oregon,4334.064096,Yes,Bachelor,F,123,Corporate Auto,590.4
+VW82067,Washington,5181.620895,Yes,Master,F,64,Personal Auto,307.2
+QE52050,California,5678.050167,Yes,Bachelor,F,76,Corporate Auto,364.8
+BC43958,California,7285.030983,Yes,High School or Below,M,61,Corporate Auto,386.031248
+HO50571,California,10208.92761,Yes,College,F,129,Personal Auto,619.2
+UG93476,California,8002.308333,Yes,College,F,107,Personal Auto,513.6
+ST96866,Washington,3123.080994,Yes,Bachelor,M,101,Special Auto,960.115399
+QZ81258,Oregon,13197.92893,Yes,College,F,68,Personal Auto,326.4
+UK68427,Washington,6369.262355,Yes,High School or Below,M,83,Personal Auto,398.4
+GF17866,Oregon,3873.647046,Yes,College,M,105,Corporate Auto,701.708239
+DB42794,California,4362.931238,Yes,College,M,110,Personal Auto,528.0
+KI56154,Nevada,9048.983447,Yes,High School or Below,M,119,Personal Auto,571.2
+XG14438,Arizona,13727.79972,Yes,College,M,126,Personal Auto,604.8
+ET47892,Oregon,12280.76661,Yes,College,M,102,Personal Auto,489.6
+XC32316,Arizona,9657.579498,Yes,High School or Below,M,131,Corporate Auto,628.8
+WF91295,Oregon,4254.620669,Yes,High School or Below,F,61,Personal Auto,292.8
+MW48891,Washington,8007.399376,Yes,High School or Below,F,112,Personal Auto,537.6
+VL58402,Washington,2580.849899,Yes,College,M,66,Personal Auto,316.8
+QC93181,California,25464.82059,Yes,College,F,97,Corporate Auto,465.6
+LC87490,Arizona,2248.449633,Yes,Bachelor,F,63,Personal Auto,347.857619
+VX85673,Arizona,4250.282624,Yes,High School or Below,F,61,Personal Auto,292.8
+AA16582,Washington,24127.50402,Yes,Bachelor,M,71,Personal Auto,511.2
+VC70716,Arizona,9657.579498,Yes,High School or Below,M,131,Corporate Auto,628.8
+IJ50779,Washington,12298.6863,Yes,High School or Below,M,113,Personal Auto,542.4
+VI14730,Oregon,8382.630118,Yes,High School or Below,M,117,Personal Auto,561.6
+UH41125,Arizona,2227.072755,Yes,High School or Below,M,61,Personal Auto,292.8
+BV35683,Arizona,8256.2978,Yes,Bachelor,F,69,Personal Auto,159.383042
+NU22358,Washington,5181.620895,Yes,Master,F,64,Special Auto,307.2
+GR90142,Oregon,3808.122147,Yes,College,F,94,Personal Auto,451.2
+GA74551,Oregon,23594.6802,Yes,Bachelor,M,66,Personal Auto,86.461582
+GQ20713,Nevada,4834.710493,Yes,College,F,66,Personal Auto,316.8
+DU39756,Nevada,4170.687348,Yes,Master,F,107,Corporate Auto,513.6
+LO40410,Oregon,2395.57,Yes,Doctor,F,63,Personal Auto,333.696228
+CX34236,Oregon,9095.049868,Yes,College,M,116,Personal Auto,556.8
+AS78838,California,2453.570794,Yes,Bachelor,M,69,Personal Auto,331.2
+MC69755,Washington,5678.050167,Yes,Bachelor,F,76,Personal Auto,364.8
+MO68226,California,7462.926263,Yes,College,F,93,Personal Auto,7.345946
+GO94903,Oregon,4770.550911,Yes,College,F,65,Personal Auto,362.774545
+CF44171,California,4334.064096,Yes,Bachelor,F,123,Personal Auto,590.4
+OL82456,Oregon,3954.344534,Yes,Bachelor,M,103,Personal Auto,535.080276
+UY13430,Oregon,8879.790017,Yes,High School or Below,F,113,Special Auto,528.20086
+MP76478,Washington,8646.504109,Yes,High School or Below,F,108,Corporate Auto,369.818708
+BU17847,Arizona,9075.768214,Yes,Master,M,116,Personal Auto,158.077504
+IQ24777,Nevada,8044.872393,Yes,Bachelor,M,67,Personal Auto,284.000172
+TR40401,Oregon,5073.282126,Yes,Doctor,M,125,Personal Auto,600.0
+RA98783,Arizona,27789.69235,Yes,Bachelor,F,89,Corporate Auto,395.729716
+UO59377,Arizona,10083.48688,Yes,High School or Below,F,90,Personal Auto,571.479602
+FT86104,California,4650.063763,Yes,College,M,65,Corporate Auto,468.0
+XV69290,California,22332.43946,Yes,College,M,97,Corporate Auto,484.013411
+DB16336,Nevada,2659.70565,Yes,College,F,87,Corporate Auto,420.041981
+AL50693,Oregon,3567.503755,Yes,Bachelor,M,102,Corporate Auto,660.430456
+RF35142,Nevada,8257.666512,Yes,Bachelor,F,73,Personal Auto,424.330166
+VZ23007,Oregon,5380.898636,Yes,College,F,67,Personal Auto,321.6
+RR49534,Oregon,3265.156348,Yes,Bachelor,F,82,Personal Auto,393.6
+OE14751,Oregon,3528.044252,Yes,Doctor,M,92,Personal Auto,441.6
+XQ19793,Arizona,4772.943848,Yes,High School or Below,M,133,Personal Auto,638.4
+MF74413,Oregon,9657.579498,Yes,High School or Below,M,131,Personal Auto,628.8
+IP93821,California,3600.934326,Yes,High School or Below,F,101,Personal Auto,694.598288
+KB53430,Oregon,2227.072755,Yes,High School or Below,M,61,Personal Auto,292.8
+NB86870,Arizona,16468.22079,Yes,High School or Below,F,63,Personal Auto,685.12694
+UD47050,Oregon,6005.214792,Yes,High School or Below,M,76,Corporate Auto,364.8
+BP92643,Arizona,13770.97618,Yes,High School or Below,F,116,Personal Auto,556.8
+RK59543,California,5595.389905,Yes,High School or Below,F,71,Personal Auto,340.8
+FF77476,California,2397.036098,Yes,High School or Below,F,65,Corporate Auto,572.072106
+KA61892,Arizona,3873.647046,Yes,College,M,105,Personal Auto,701.708239
+LT32391,California,11981.98481,Yes,Master,F,62,Personal Auto,257.248789
+ZR88383,Nevada,5380.898636,Yes,College,F,67,Personal Auto,321.6
+XI52305,California,4984.618655,Yes,Bachelor,M,62,Personal Auto,80.73124
+ZH55575,California,5217.513287,Yes,Bachelor,F,66,Corporate Auto,261.930545
+RO70057,Nevada,6369.262355,Yes,High School or Below,M,83,Personal Auto,398.4
+QW21219,California,16468.22079,Yes,High School or Below,F,63,Corporate Auto,685.12694
+OU40102,Oregon,6503.397049,Yes,High School or Below,F,84,Special Auto,451.670309
+AI74959,California,3933.813993,Yes,High School or Below,M,103,Personal Auto,674.973614
+FB80807,Oregon,5528.212807,Yes,Bachelor,M,72,Personal Auto,345.6
+YC11951,Oregon,7519.133631,Yes,High School or Below,M,95,Corporate Auto,185.355353
+BQ94892,Oregon,3230.576665,Yes,College,M,81,Personal Auto,207.75186
+TW12556,Oregon,4428.031583,Yes,High School or Below,F,110,Personal Auto,303.872752
+DZ45471,Nevada,7582.113842,Yes,College,M,64,Personal Auto,268.471802
+RV14138,Nevada,4334.064096,Yes,Bachelor,F,123,Personal Auto,590.4
+TE35954,Arizona,2674.730716,Yes,College,M,69,Personal Auto,331.2
+LL95376,Washington,2759.978287,Yes,Bachelor,M,69,Personal Auto,331.2
+EA55071,Arizona,4376.363592,Yes,Bachelor,F,111,Personal Auto,60.036683
+YL74911,California,8714.922135,Yes,College,F,118,Personal Auto,566.4
+CF26207,California,7019.177186,Yes,College,M,63,Personal Auto,302.4
+LU82585,Nevada,6366.225775,Yes,High School or Below,M,80,Personal Auto,384.0
+PC80039,Oregon,2359.423599,Yes,Bachelor,F,63,Personal Auto,352.394515
+UL10037,Oregon,10484.91535,Yes,College,F,89,Corporate Auto,49.451117
+WW16329,Oregon,10208.92761,Yes,College,F,129,Corporate Auto,619.2
+ME84824,Arizona,5989.773931,Yes,College,M,154,Personal Auto,739.2
+GU29647,Oregon,21423.63723,Yes,Bachelor,M,65,Personal Auto,312.0
+PY51963,California,33473.34946,Yes,Bachelor,F,106,Corporate Auto,508.8
+BX24569,California,3567.503755,Yes,Bachelor,M,102,Personal Auto,660.430456
+WE38399,California,4974.801539,Yes,Bachelor,M,65,Personal Auto,467.803638
+LQ50657,Arizona,3644.833554,Yes,High School or Below,F,90,Personal Auto,432.0
+CV29889,California,2393.915369,Yes,College,M,70,Personal Auto,425.266308
+ET79815,California,5926.729379,Yes,College,M,96,Personal Auto,460.8
+NE60110,Arizona,5989.773931,Yes,College,M,154,Personal Auto,739.2
+PY98958,Oregon,12036.62051,Yes,Bachelor,M,104,Special Auto,499.2
+WD38067,California,10656.88195,Yes,Bachelor,F,88,Personal Auto,631.743039
+UF73578,California,5838.89915,Yes,High School or Below,M,73,Personal Auto,281.295903
+RN82884,Arizona,4282.947971,Yes,College,F,109,Personal Auto,166.937747
+XZ51937,California,4626.801093,Yes,Master,F,114,Personal Auto,547.2
+ME83611,Nevada,2530.705137,Yes,Bachelor,F,63,Personal Auto,61.769564
+LD68165,Arizona,26197.41498,Yes,High School or Below,F,113,Corporate Auto,542.4
+OR28030,California,16979.79757,Yes,Bachelor,M,73,Corporate Auto,525.6
+ZL30083,Oregon,9048.983447,Yes,High School or Below,M,119,Personal Auto,571.2
+QU69375,Nevada,5568.947534,Yes,High School or Below,M,79,Corporate Auto,407.440238
+RE29131,Oregon,4349.30875,Yes,College,F,108,Personal Auto,112.660916
+QN60028,California,2759.978287,Yes,Bachelor,M,69,Corporate Auto,331.2
+TY84623,California,9816.528302,Yes,College,M,62,Corporate Auto,128.969729
+IS63817,California,6047.02516,Yes,College,M,76,Corporate Auto,364.8
+SP29219,California,3885.456401,Yes,College,M,105,Personal Auto,504.0
+JL52508,Oregon,5073.282126,Yes,Doctor,M,125,Personal Auto,600.0
+NH35059,Nevada,3885.456401,Yes,College,M,105,Corporate Auto,504.0
+KB99097,California,4462.997006,Yes,Bachelor,F,73,Special Auto,350.4
+BN87372,Oregon,4974.801539,Yes,Bachelor,M,65,Personal Auto,467.803638
+TK38409,Nevada,2616.613903,Yes,College,M,66,Personal Auto,316.8
+UQ51981,Oregon,8879.790017,Yes,High School or Below,F,113,Personal Auto,528.20086
+HZ52656,Washington,2530.705137,Yes,Bachelor,F,63,Personal Auto,61.769564
+TA34903,Oregon,5838.89915,Yes,High School or Below,M,73,Personal Auto,281.295903
+QJ65091,Arizona,8007.399376,Yes,High School or Below,F,112,Corporate Auto,537.6
+CG90504,Oregon,4770.550911,Yes,College,F,65,Personal Auto,362.774545
+JH14651,Washington,3237.996209,Yes,Master,M,83,Personal Auto,326.281835
+YD74214,California,3808.122147,Yes,College,F,94,Personal Auto,451.2
+IL72707,California,3265.156348,Yes,Bachelor,F,82,Personal Auto,393.6
+ID30085,Arizona,8007.399376,Yes,High School or Below,F,112,Personal Auto,537.6
+UQ67668,Nevada,5639.941974,Yes,High School or Below,M,70,Personal Auto,425.800112
+SJ87108,Arizona,4334.064096,Yes,Bachelor,F,123,Corporate Auto,590.4
+FY32213,California,5595.389905,Yes,High School or Below,F,71,Personal Auto,340.8
+KJ29915,California,5246.278375,Yes,Bachelor,F,66,Personal Auto,456.702735
+OD76309,Washington,7805.31287,Yes,College,F,106,Personal Auto,508.8
+MN82687,Oregon,5470.060561,Yes,Bachelor,F,138,Personal Auto,702.990032
+ZB87718,Arizona,8714.922135,Yes,College,F,118,Personal Auto,566.4
+AS18084,California,11638.89947,Yes,College,F,102,Personal Auto,489.6
+LJ59940,Nevada,16468.22079,Yes,High School or Below,F,63,Corporate Auto,685.12694
+ZH19885,Washington,2514.59196,Yes,High School or Below,F,65,Personal Auto,156.124914
+KF80172,Nevada,2647.519741,Yes,College,M,69,Personal Auto,300.056383
+CE46475,California,4605.036646,Yes,College,F,63,Corporate Auto,302.4
+WB66665,Nevada,4349.30875,Yes,College,F,108,Corporate Auto,112.660916
+MC36247,Oregon,16473.16905,Yes,Bachelor,M,106,Personal Auto,508.8
+YS74016,California,3123.080994,Yes,Bachelor,M,101,Personal Auto,960.115399
+XP61922,California,2530.705137,Yes,Bachelor,F,63,Personal Auto,61.769564
+PB63095,Washington,5568.947534,Yes,High School or Below,M,79,Personal Auto,407.440238
+XR64251,Nevada,2725.356404,Yes,Master,F,69,Personal Auto,56.60333
+EY97047,Oregon,2647.519741,Yes,College,M,69,Corporate Auto,300.056383
+CM88932,Oregon,3554.845264,Yes,Master,F,88,Corporate Auto,55.510526
+PS43764,Washington,5169.49937,Yes,High School or Below,M,73,Special Auto,350.4
+WM65373,California,8002.308333,Yes,College,F,107,Corporate Auto,513.6
+WG50184,Arizona,5332.462694,Yes,Doctor,F,66,Corporate Auto,309.577946
+EN77569,Oregon,3808.122147,Yes,College,F,94,Special Auto,451.2
+DY87071,Arizona,7519.133631,Yes,High School or Below,M,95,Personal Auto,185.355353
+OQ51004,California,3954.344534,Yes,Bachelor,M,103,Personal Auto,535.080276
+ZH89968,Washington,13770.97618,Yes,High School or Below,F,116,Personal Auto,556.8
+MA47641,Oregon,10408.96865,Yes,High School or Below,M,101,Personal Auto,523.815839
+DC46685,California,11638.89947,Yes,College,F,102,Corporate Auto,489.6
+XN62489,Oregon,2538.62632,Yes,Bachelor,M,71,Corporate Auto,340.8
+RX24650,Oregon,4772.943848,Yes,High School or Below,M,133,Corporate Auto,638.4
+CX22458,California,9075.768214,Yes,Master,M,116,Personal Auto,158.077504
+TY43440,California,8819.018934,Yes,High School or Below,M,110,Personal Auto,528.0
+WA25797,Washington,8564.768226,Yes,High School or Below,M,107,Personal Auto,178.006524
+SV48204,Oregon,10484.91535,Yes,College,F,89,Personal Auto,49.451117
+AR47849,Nevada,5015.009472,Yes,Bachelor,F,130,Personal Auto,624.0
+LH91968,Oregon,8838.085637,Yes,Bachelor,M,114,Corporate Auto,133.425609
+NL32558,Arizona,6503.397049,Yes,High School or Below,F,84,Personal Auto,451.670309
+DQ69331,Washington,2227.072755,Yes,High School or Below,M,61,Personal Auto,292.8
+LW43115,California,2725.356404,Yes,Master,F,69,Personal Auto,56.60333
+MW62634,California,2227.072755,Yes,High School or Below,M,61,Corporate Auto,292.8
+DB16336,Nevada,2659.70565,Yes,College,F,87,Corporate Auto,420.041981
+UB18338,Oregon,12168.74492,Yes,Bachelor,M,115,Personal Auto,828.0
+WF51811,Arizona,2719.506996,Yes,College,F,72,Personal Auto,345.6
+ZK11389,Oregon,23594.6802,Yes,Bachelor,M,66,Corporate Auto,86.461582
+EW67348,Nevada,4834.710493,Yes,College,F,66,Personal Auto,316.8
+ZE76673,Oregon,10972.06778,Yes,Doctor,M,137,Personal Auto,657.6
+WC21120,California,8002.308333,Yes,College,F,107,Personal Auto,513.6
+IM98086,California,3230.576665,Yes,College,M,81,Personal Auto,207.75186
+PQ72803,Washington,2886.451602,Yes,High School or Below,F,78,Personal Auto,486.278557
+YF87007,Oregon,10083.48688,Yes,High School or Below,F,90,Corporate Auto,571.479602
+KE63160,Oregon,6057.07208,Yes,Bachelor,M,83,Personal Auto,398.4
+MU67498,California,7200.664877,Yes,College,F,66,Corporate Auto,316.8
+IS21172,Oregon,4726.869327,Yes,Bachelor,F,124,Personal Auto,839.348464
+WH52799,Arizona,3808.122147,Yes,College,F,94,Corporate Auto,451.2
+HA72996,Nevada,4349.30875,Yes,College,F,108,Corporate Auto,112.660916
+XO96556,Arizona,2551.226692,Yes,Master,M,63,Personal Auto,392.235698
+LZ52266,California,3731.504584,Yes,High School or Below,F,96,Personal Auto,460.8
+ZO23305,California,4929.549699,Yes,Bachelor,M,63,Personal Auto,351.270869
+MN83273,California,41787.90343,Yes,High School or Below,F,119,Personal Auto,571.2
+EW67348,Nevada,4834.710493,Yes,College,F,66,Personal Auto,316.8
+SD67101,Nevada,3600.934326,Yes,High School or Below,F,101,Personal Auto,694.598288
+CY47265,Oregon,2886.451602,Yes,High School or Below,F,78,Personal Auto,486.278557
+MJ54807,Nevada,16473.16905,Yes,Bachelor,M,106,Personal Auto,508.8
+JH30384,California,6503.397049,Yes,High School or Below,F,84,Personal Auto,451.670309
+RY38931,Arizona,5528.212807,Yes,Bachelor,M,72,Personal Auto,345.6
+CV49750,Arizona,21423.63723,Yes,Bachelor,M,65,Personal Auto,312.0
+GJ79432,Nevada,6005.214792,Yes,High School or Below,M,76,Personal Auto,364.8
+CW49887,California,4626.801093,Yes,Master,F,114,Special Auto,547.2
+NN51066,Oregon,2886.451602,Yes,High School or Below,F,78,Personal Auto,486.278557
+FR66336,California,5325.724541,Yes,High School or Below,M,73,Personal Auto,496.474767
+VI66860,Nevada,3554.845264,Yes,Master,F,88,Corporate Auto,55.510526
+ZO89996,Oregon,2616.613903,Yes,College,M,66,Personal Auto,316.8
+VU99589,Arizona,34611.37896,Yes,High School or Below,F,109,Personal Auto,523.2
+RY10920,Oregon,4330.38602,Yes,College,M,107,Personal Auto,513.6
+NB27041,Arizona,9035.671134,Yes,High School or Below,F,113,Corporate Auto,542.4
+VG16827,California,4626.801093,Yes,Master,F,114,Personal Auto,547.2
+FV33188,Washington,2453.570794,Yes,Bachelor,M,69,Personal Auto,331.2
+VN92740,Arizona,2771.045031,Yes,College,F,71,Corporate Auto,18.918935
+KR25511,Washington,6005.214792,Yes,High School or Below,M,76,Corporate Auto,364.8
+WT38706,Oregon,14635.45158,Yes,Bachelor,F,139,Personal Auto,667.2
+MG10140,Oregon,3746.751625,Yes,College,F,94,Personal Auto,19.575683
+EZ70589,Washington,7462.926263,Yes,College,F,93,Personal Auto,7.345946
+AD28535,California,3554.845264,Yes,Master,F,88,Personal Auto,55.510526
+CA55066,Arizona,12157.32992,Yes,High School or Below,M,103,Personal Auto,494.4
+CJ64468,Oregon,4770.550911,Yes,College,F,65,Personal Auto,362.774545
+MZ24175,Arizona,3096.511217,Yes,College,F,79,Personal Auto,379.2
+OE88763,California,11315.20373,Yes,Bachelor,F,101,Corporate Auto,484.8
+LM19287,Oregon,3731.504584,Yes,High School or Below,F,96,Personal Auto,460.8
+IH35630,Oregon,41787.90343,Yes,High School or Below,F,119,Personal Auto,571.2
+TE44937,Oregon,13466.92071,Yes,High School or Below,F,119,Personal Auto,571.2
+ZN71189,Oregon,4014.453113,Yes,Doctor,F,99,Personal Auto,475.2
+OM55336,Nevada,7507.455372,Yes,College,M,64,Personal Auto,231.201886
+LD48189,Nevada,5979.724161,Yes,High School or Below,F,76,Personal Auto,547.2
+BD84823,Oregon,12157.32992,Yes,High School or Below,M,103,Personal Auto,494.4
+WE21182,Oregon,5169.49937,Yes,High School or Below,M,73,Personal Auto,350.4
+FP17993,Arizona,5504.139033,Yes,Bachelor,F,73,Personal Auto,350.4
+WN13366,Arizona,5595.389905,Yes,High School or Below,F,71,Personal Auto,340.8
+JB20891,Arizona,10083.48688,Yes,High School or Below,F,90,Personal Auto,571.479602
+IV60781,California,4014.453113,Yes,Doctor,F,99,Personal Auto,475.2
+UA38043,California,2397.036098,Yes,High School or Below,F,65,Personal Auto,572.072106
+ES66762,Oregon,10656.88195,Yes,Bachelor,F,88,Personal Auto,631.743039
+YU72630,Arizona,2592.437797,Yes,High School or Below,M,65,Personal Auto,312.0
+UU32345,California,22332.43946,Yes,College,M,97,Corporate Auto,484.013411
+QS35019,California,14435.67365,Yes,Master,M,119,Personal Auto,109.906628
+MU53420,Oregon,5325.724541,Yes,High School or Below,M,73,Personal Auto,496.474767
+VJ64329,Oregon,25464.82059,Yes,College,F,97,Corporate Auto,465.6
+AQ51368,Oregon,10656.88195,Yes,Bachelor,F,88,Corporate Auto,631.743039
+QE12539,California,12731.95161,Yes,Doctor,M,105,Personal Auto,504.0
+MB98372,Oregon,2771.045031,Yes,College,F,71,Corporate Auto,18.918935
+YB39959,Oregon,3237.996209,Yes,Master,M,83,Personal Auto,326.281835
+UV54104,Oregon,2300.691547,Yes,Bachelor,M,63,Personal Auto,302.4
+WY58555,Oregon,4929.549699,Yes,Bachelor,M,63,Personal Auto,351.270869
+XS17260,Oregon,12280.76661,Yes,College,M,102,Personal Auto,489.6
+VM13430,Oregon,8609.158215,Yes,Bachelor,F,107,Corporate Auto,289.040734
+AC42963,California,21423.63723,Yes,Bachelor,M,65,Special Auto,312.0
+FV83989,Arizona,2453.570794,Yes,Bachelor,M,69,Personal Auto,331.2
+RD89159,Oregon,4362.931238,Yes,College,M,110,Personal Auto,528.0
+OK14812,Nevada,2491.317024,Yes,Doctor,M,62,Personal Auto,67.530904
+DD44177,California,2395.57,Yes,Doctor,F,63,Personal Auto,333.696228
+KY33386,Washington,8007.399376,Yes,High School or Below,F,112,Personal Auto,537.6
+VY40793,Oregon,4270.034394,Yes,College,M,122,Personal Auto,725.870693
+KT54608,Arizona,2619.337376,Yes,Bachelor,M,66,Corporate Auto,225.578841
+JS38272,Arizona,4270.034394,Yes,College,M,122,Personal Auto,725.870693
+QP65569,Arizona,12157.32992,Yes,High School or Below,M,103,Personal Auto,494.4
+PP92749,California,3939.00637,Yes,Bachelor,F,99,Special Auto,882.871945
+QF74806,California,6047.02516,Yes,College,M,76,Personal Auto,364.8
+TG97744,Oregon,3265.156348,Yes,Bachelor,F,82,Corporate Auto,393.6
+NI99807,Oregon,13869.92705,Yes,College,M,118,Personal Auto,612.300581
+GU91528,Oregon,4254.620669,Yes,High School or Below,F,61,Personal Auto,292.8
+ZJ26179,Oregon,8382.478392,Yes,Bachelor,M,71,Personal Auto,791.878042
+DP77737,Oregon,15114.40241,Yes,High School or Below,F,100,Personal Auto,480.0
+DN66715,California,5181.620895,Yes,Master,F,64,Personal Auto,307.2
+NR32615,California,5498.940679,Yes,College,M,73,Corporate Auto,350.4
+PL18921,Oregon,11981.98481,Yes,Master,F,62,Personal Auto,257.248789
+CF27806,California,5470.060561,Yes,Bachelor,F,138,Personal Auto,702.990032
+DJ11965,California,4904.894731,Yes,College,F,139,Personal Auto,667.2
+DA54619,Oregon,9035.671134,Yes,High School or Below,F,113,Personal Auto,542.4
+AW48347,Washington,13024.13012,Yes,Master,M,125,Personal Auto,900.0
+IS94199,California,4254.620669,Yes,High School or Below,F,61,Personal Auto,292.8
+ZH93283,Arizona,6005.847375,Yes,College,M,86,Personal Auto,412.8
+IJ21010,Arizona,5015.009472,Yes,Bachelor,F,130,Personal Auto,624.0
+PC83755,Oregon,2471.528431,Yes,High School or Below,M,61,Personal Auto,114.273025
+NQ32487,California,3600.934326,Yes,High School or Below,F,101,Personal Auto,694.598288
+NT76210,Nevada,3123.080994,Yes,Bachelor,M,101,Personal Auto,960.115399
+KC50464,Arizona,2574.020376,Yes,Master,F,65,Corporate Auto,42.689135
+FL69363,Oregon,9075.768214,Yes,Master,M,116,Personal Auto,158.077504
+DU39756,Nevada,4170.687348,Yes,Master,F,107,Corporate Auto,513.6
+YW85018,Nevada,2810.464447,Yes,Bachelor,M,71,Personal Auto,340.8
+ZK83518,California,4386.277558,Yes,College,M,67,Personal Auto,321.6
+VE72838,Arizona,13770.97618,Yes,High School or Below,F,116,Personal Auto,556.8
+CW12066,Oregon,11638.89947,Yes,College,F,102,Corporate Auto,489.6
+NK91488,Nevada,5479.555081,Yes,Master,M,68,Personal Auto,326.4
+RI46607,California,5015.009472,Yes,Bachelor,F,130,Corporate Auto,624.0
+LC90366,Nevada,16473.16905,Yes,Bachelor,M,106,Personal Auto,508.8
+ZS50183,Arizona,8002.308333,Yes,College,F,107,Corporate Auto,513.6
+OI98135,Washington,3933.813993,Yes,High School or Below,M,103,Personal Auto,674.973614
+DY22077,Arizona,8622.835375,Yes,Bachelor,M,73,Corporate Auto,350.4
+QL20148,Oregon,22332.43946,Yes,College,M,97,Personal Auto,484.013411
+EM27919,California,4458.113369,Yes,Bachelor,M,65,Personal Auto,312.0
+PF81183,California,5389.499465,Yes,College,M,136,Corporate Auto,57.712985
+RX13282,Oregon,12168.74492,Yes,Bachelor,M,115,Personal Auto,828.0
+RO57944,Nevada,26197.41498,Yes,High School or Below,F,113,Personal Auto,542.4
+SV43220,Oregon,9816.528302,Yes,College,M,62,Personal Auto,128.969729
+LH91968,Oregon,8838.085637,Yes,Bachelor,M,114,Corporate Auto,133.425609
+RU50098,Arizona,2574.020376,Yes,Master,F,65,Personal Auto,42.689135
+RE52529,California,14024.35839,Yes,High School or Below,F,115,Corporate Auto,256.43803
+MT58123,California,13869.92705,Yes,College,M,118,Corporate Auto,612.300581
+ZZ22047,Washington,5548.031892,Yes,Bachelor,M,69,Corporate Auto,331.2
+EE57466,Arizona,2397.036098,Yes,High School or Below,F,65,Personal Auto,572.072106
+KZ26788,Washington,4118.588554,Yes,Bachelor,F,103,Personal Auto,494.4
+NM57315,California,16979.79757,Yes,Bachelor,M,73,Special Auto,525.6
+YT91759,California,6366.225775,Yes,High School or Below,M,80,Personal Auto,384.0
+GD29440,Washington,2538.62632,Yes,Bachelor,M,71,Personal Auto,340.8
+FP17993,Arizona,5504.139033,Yes,Bachelor,F,73,Personal Auto,350.4
+FM14335,Washington,10484.91535,Yes,College,F,89,Personal Auto,49.451117
+TB53616,California,10408.96865,Yes,High School or Below,M,101,Personal Auto,523.815839
+BX70848,Washington,13727.79972,Yes,College,M,126,Personal Auto,604.8
+QB24570,Oregon,9031.214859,Yes,Master,F,122,Corporate Auto,650.52179
+GI46001,California,6846.150323,Yes,Bachelor,F,95,Personal Auto,456.0
+UZ97486,California,16979.79757,Yes,Bachelor,M,73,Corporate Auto,525.6
+IV60781,California,4014.453113,Yes,Doctor,F,99,Personal Auto,475.2
+PU41916,Oregon,22103.5072,Yes,College,M,102,Personal Auto,489.6
+KO44736,Oregon,16979.79757,Yes,Bachelor,M,73,Personal Auto,525.6
+WS25565,California,8509.850887,Yes,Master,M,74,Personal Auto,523.888845
+KR35099,Washington,7507.455372,Yes,College,M,64,Personal Auto,231.201886
+UU22643,Oregon,3600.934326,Yes,High School or Below,F,101,Personal Auto,694.598288
+HD29166,Oregon,14635.45158,Yes,Bachelor,F,139,Personal Auto,667.2
+EW13798,California,4014.453113,Yes,Doctor,F,99,Personal Auto,475.2
+DP46882,California,2886.451602,Yes,High School or Below,F,78,Corporate Auto,486.278557
+ZW79814,California,6689.022728,Yes,High School or Below,M,84,Personal Auto,599.000883
+HM38744,Oregon,16473.16905,Yes,Bachelor,M,106,Corporate Auto,508.8
+LO39834,Oregon,4334.064096,Yes,Bachelor,F,123,Personal Auto,590.4
+ML10022,Nevada,13197.92893,Yes,College,F,68,Personal Auto,326.4
+JK57654,California,10972.06778,Yes,Doctor,M,137,Personal Auto,657.6
+SC23927,California,4772.943848,Yes,High School or Below,M,133,Personal Auto,638.4
+UK79109,California,9095.049868,Yes,College,M,116,Corporate Auto,556.8
+IE85867,Arizona,41787.90343,Yes,High School or Below,F,119,Personal Auto,571.2
+VD78722,Oregon,2647.519741,Yes,College,M,69,Personal Auto,300.056383
+NW54906,Oregon,13869.92705,Yes,College,M,118,Personal Auto,612.300581
+WO89464,Oregon,2619.337376,Yes,Bachelor,M,66,Personal Auto,225.578841
+QI21338,Oregon,4669.22664,Yes,High School or Below,F,116,Personal Auto,556.8
+WH76688,Oregon,5555.830205,Yes,Bachelor,M,72,Personal Auto,471.443077
+KV56995,Nevada,3954.344534,Yes,Bachelor,M,103,Personal Auto,535.080276
+VU72280,California,5318.89664,Yes,Bachelor,F,67,Corporate Auto,321.6
+MD87746,Oregon,7507.455372,Yes,College,M,64,Personal Auto,231.201886
+QX54905,Nevada,7200.664877,Yes,College,F,66,Corporate Auto,316.8
+SV15363,California,6366.225775,Yes,High School or Below,M,80,Personal Auto,384.0
+IF32545,Nevada,5096.673223,Yes,Master,F,65,Corporate Auto,312.0
+FL67726,Washington,10408.96865,Yes,High School or Below,M,101,Personal Auto,523.815839
+LJ79533,Nevada,13466.92071,Yes,High School or Below,F,119,Special Auto,571.2
+XM72420,Arizona,3919.366722,Yes,High School or Below,F,97,Personal Auto,558.099357
+KO44736,Oregon,16979.79757,Yes,Bachelor,M,73,Personal Auto,525.6
+YT91759,California,6366.225775,Yes,High School or Below,M,80,Personal Auto,384.0
+EQ59908,California,3237.996209,Yes,Master,M,83,Corporate Auto,326.281835
+PW69692,Oregon,3861.486269,Yes,College,F,95,Personal Auto,281.110788
+OB69329,California,6273.911874,Yes,College,F,86,Personal Auto,412.8
+AT89553,California,5926.729379,Yes,College,M,96,Personal Auto,460.8
+BW76745,Oregon,2491.317024,Yes,Doctor,M,62,Personal Auto,67.530904
+TS42594,California,13770.97618,Yes,High School or Below,F,116,Personal Auto,556.8
+ED82243,California,7019.177186,Yes,College,M,63,Personal Auto,302.4
+IY87065,California,5246.278375,Yes,Bachelor,F,66,Corporate Auto,456.702735
+TR81766,California,7462.926263,Yes,College,F,93,Corporate Auto,7.345946
+EP72155,California,2004.350666,Yes,College,F,66,Personal Auto,316.8
+NB10500,California,3939.00637,Yes,Bachelor,F,99,Personal Auto,882.871945
+MH14039,California,2592.437797,Yes,High School or Below,M,65,Personal Auto,312.0
+JA76884,California,14435.67365,Yes,Master,M,119,Personal Auto,109.906628
+NN44758,Arizona,4669.22664,Yes,High School or Below,F,116,Personal Auto,556.8
+OQ82364,Nevada,6846.150323,Yes,Bachelor,F,95,Corporate Auto,456.0
+DA84476,Oregon,7019.177186,Yes,College,M,63,Corporate Auto,302.4
+SC92090,Arizona,8717.049833,Yes,College,M,74,Personal Auto,355.2
+GN46207,Oregon,4170.687348,Yes,Master,F,107,Personal Auto,513.6
+No50634,Oregon,4330.38602,Yes,College,M,107,Personal Auto,513.6
+FL85008,Oregon,13466.92071,Yes,High School or Below,F,119,Personal Auto,571.2
+JL15127,Nevada,9816.528302,Yes,College,M,62,Personal Auto,128.969729
+NF60680,Arizona,20096.89337,Yes,High School or Below,F,71,Personal Auto,379.029102
+MB60322,Arizona,5332.462694,Yes,Doctor,F,66,Special Auto,309.577946
+BX20846,Oregon,3861.486269,Yes,College,F,95,Personal Auto,281.110788
+GF97506,Nevada,9048.983447,Yes,High School or Below,M,119,Personal Auto,571.2
+TL60066,California,2397.036098,Yes,High School or Below,F,65,Personal Auto,572.072106
+JV23769,Oregon,2725.356404,Yes,Master,F,69,Personal Auto,56.60333
+KC32511,Oregon,5181.620895,Yes,Master,F,64,Personal Auto,307.2
+IK64989,Washington,4458.113369,Yes,Bachelor,M,65,Personal Auto,312.0
+MQ68407,Oregon,4376.363592,Yes,Bachelor,F,111,Personal Auto,60.036683
+EL89222,California,8609.158215,Yes,Bachelor,F,107,Personal Auto,289.040734
+UP31333,Washington,13869.92705,Yes,College,M,118,Corporate Auto,612.300581
+AT31367,California,6273.911874,Yes,College,F,86,Corporate Auto,412.8
+ZX93551,Arizona,2867.312197,Yes,Bachelor,F,78,Personal Auto,374.4
+WV57524,Oregon,10208.92761,Yes,College,F,129,Personal Auto,619.2
+XK84089,California,2619.337376,Yes,Bachelor,M,66,Personal Auto,225.578841
+VU30980,California,9657.579498,Yes,High School or Below,M,131,Personal Auto,628.8
+WK64739,Arizona,2359.423599,Yes,Bachelor,F,63,Corporate Auto,352.394515
+LQ50657,Arizona,3644.833554,Yes,High School or Below,F,90,Personal Auto,432.0
+SO55284,Nevada,8646.504109,Yes,High School or Below,F,108,Personal Auto,369.818708
+IE57921,California,4726.869327,Yes,Bachelor,F,124,Personal Auto,839.348464
+SR47878,California,5595.389905,Yes,High School or Below,F,71,Personal Auto,340.8
+QM61543,Arizona,5639.941974,Yes,High School or Below,M,70,Corporate Auto,425.800112
+GU91528,Oregon,4254.620669,Yes,High School or Below,F,61,Personal Auto,292.8
+WR45726,Arizona,11315.20373,Yes,Bachelor,F,101,Special Auto,484.8
+VG45203,Nevada,13197.92893,Yes,College,F,68,Personal Auto,326.4
+AT84725,Washington,4650.063763,Yes,College,M,65,Personal Auto,468.0
+ZB87718,Arizona,8714.922135,Yes,College,F,118,Personal Auto,566.4
+IY38767,Oregon,5325.724541,Yes,High School or Below,M,73,Personal Auto,496.474767
+JP69864,Washington,2248.449633,Yes,Bachelor,F,63,Personal Auto,347.857619
+XT67997,California,5979.724161,Yes,High School or Below,F,76,Personal Auto,547.2
+WV53830,Oregon,16301.9676,Yes,Master,F,85,Personal Auto,574.024018
+IT78748,Oregon,6503.397049,Yes,High School or Below,F,84,Special Auto,451.670309
+NX11526,Arizona,2759.978287,Yes,Bachelor,M,69,Corporate Auto,331.2
+TS34391,Oregon,8092.87696,Yes,College,M,102,Personal Auto,369.614729
+EK87467,Arizona,2722.210707,Yes,College,F,71,Personal Auto,398.502948
+GD86131,California,2722.210707,Yes,College,F,71,Corporate Auto,398.502948
+LV27997,Oregon,7582.113842,Yes,College,M,64,Personal Auto,268.471802
+HS85465,California,2759.978287,Yes,Bachelor,M,69,Corporate Auto,331.2
+CU84967,California,4428.031583,Yes,High School or Below,F,110,Personal Auto,303.872752
+BA38428,Arizona,5639.941974,Yes,High School or Below,M,70,Corporate Auto,425.800112
+VC22097,Washington,8714.922135,Yes,College,F,118,Corporate Auto,566.4
+CF46699,Oregon,3567.503755,Yes,Bachelor,M,102,Personal Auto,660.430456
+KZ80424,Washington,8382.478392,Yes,Bachelor,M,71,Personal Auto,791.878042
+PI96349,California,22103.5072,Yes,College,M,102,Personal Auto,489.6
+LE95702,California,4386.277558,Yes,College,M,67,Special Auto,321.6
+MC85738,California,14635.45158,Yes,Bachelor,F,139,Personal Auto,667.2
+UG37492,California,4362.931238,Yes,College,M,110,Personal Auto,528.0
+VY40793,Oregon,4270.034394,Yes,College,M,122,Personal Auto,725.870693
+XH85336,Washington,5548.031892,Yes,Bachelor,M,69,Personal Auto,331.2
+RM10880,California,3096.511217,Yes,College,F,79,Corporate Auto,379.2
+TI19722,Washington,3436.134281,Yes,Doctor,M,88,Corporate Auto,91.834668
+KZ26788,Washington,4118.588554,Yes,Bachelor,F,103,Personal Auto,494.4
+RN82884,Arizona,4282.947971,Yes,College,F,109,Personal Auto,166.937747
+ZK56389,Arizona,2397.036098,Yes,High School or Below,F,65,Special Auto,572.072106
+XV84099,Arizona,5504.139033,Yes,Bachelor,F,73,Corporate Auto,350.4
+DS47984,Arizona,3237.996209,Yes,Master,M,83,Personal Auto,326.281835
+QC95625,California,12157.32992,Yes,High School or Below,M,103,Personal Auto,494.4
+NX62002,Oregon,17497.52201,Yes,College,M,73,Corporate Auto,350.4
+ZI95657,California,10972.06778,Yes,Doctor,M,137,Personal Auto,657.6
+ZK54897,Arizona,14435.67365,Yes,Master,M,119,Personal Auto,109.906628
+SS63511,California,8564.768226,Yes,High School or Below,M,107,Corporate Auto,178.006524
+SK47162,Oregon,3567.503755,Yes,Bachelor,M,102,Personal Auto,660.430456
+JV68002,Washington,5926.729379,Yes,College,M,96,Corporate Auto,460.8
+QE22757,Nevada,2491.317024,Yes,Doctor,M,62,Personal Auto,67.530904
+YK23193,Nevada,6057.07208,Yes,Bachelor,M,83,Personal Auto,398.4
+EK59571,Oregon,3885.456401,Yes,College,M,105,Corporate Auto,504.0
+FO13070,California,5780.182197,Yes,High School or Below,M,74,Personal Auto,787.993313
+LF55270,Oregon,10484.91535,Yes,College,F,89,Personal Auto,49.451117
+XZ62430,Arizona,6057.07208,Yes,Bachelor,M,83,Personal Auto,398.4
+UZ95992,California,4376.363592,Yes,Bachelor,F,111,Personal Auto,60.036683
+GS76685,California,10408.96865,Yes,High School or Below,M,101,Corporate Auto,523.815839
+DK92014,Arizona,4254.620669,Yes,High School or Below,F,61,Personal Auto,292.8
+MI99404,California,4650.063763,Yes,College,M,65,Personal Auto,468.0
+SK58227,California,8879.790017,Yes,High School or Below,F,113,Personal Auto,528.20086
+GY43856,California,4349.30875,Yes,College,F,108,Corporate Auto,112.660916
+OI39449,California,8002.308333,Yes,College,F,107,Personal Auto,513.6
+VV35420,Arizona,7285.030983,Yes,High School or Below,M,61,Personal Auto,386.031248
+TI14001,California,7507.455372,Yes,College,M,64,Corporate Auto,231.201886
+JF25129,California,8509.850887,Yes,Master,M,74,Personal Auto,523.888845
+ZG82132,Oregon,4118.588554,Yes,Bachelor,F,103,Personal Auto,494.4
+OM37845,California,5479.555081,Yes,Master,M,68,Personal Auto,326.4
+ZJ86769,Nevada,4686.469674,Yes,College,M,118,Personal Auto,566.4
+FS67856,California,13869.92705,Yes,College,M,118,Personal Auto,612.300581
+XT58648,Arizona,8646.504109,Yes,High School or Below,F,108,Personal Auto,369.818708
+TY43440,California,8819.018934,Yes,High School or Below,M,110,Personal Auto,528.0
+EI17022,Washington,12168.74492,Yes,Bachelor,M,115,Corporate Auto,828.0
+YO41331,Oregon,3746.751625,Yes,College,F,94,Personal Auto,19.575683
+No59551,California,4904.894731,Yes,College,F,139,Personal Auto,667.2
+BE10809,California,4250.282624,Yes,High School or Below,F,61,Personal Auto,292.8
+HH22446,Nevada,3954.344534,Yes,Bachelor,M,103,Personal Auto,535.080276
+LX46285,Oregon,9031.214859,Yes,Master,F,122,Personal Auto,650.52179
+SR71068,Washington,3933.813993,Yes,High School or Below,M,103,Personal Auto,674.973614
+EN54716,Oregon,2395.57,Yes,Doctor,F,63,Personal Auto,333.696228
+FY74419,Nevada,5470.060561,Yes,Bachelor,F,138,Personal Auto,702.990032
+JW62354,Nevada,4349.30875,Yes,College,F,108,Personal Auto,112.660916
+OS75351,Oregon,2393.915369,Yes,College,M,70,Personal Auto,425.266308
+ES57969,Oregon,2453.570794,Yes,Bachelor,M,69,Personal Auto,331.2
+KN13494,Washington,5181.620895,Yes,Master,F,64,Personal Auto,307.2
+VP84987,California,17497.52201,Yes,College,M,73,Personal Auto,350.4
+LD63324,Arizona,3230.576665,Yes,College,M,81,Corporate Auto,207.75186
+ST31207,California,5318.89664,Yes,Bachelor,F,67,Personal Auto,321.6
+RF73080,Oregon,5926.729379,Yes,College,M,96,Personal Auto,460.8
+CN63432,Arizona,13197.92893,Yes,College,F,68,Personal Auto,326.4
+SG52649,Washington,8382.630118,Yes,High School or Below,M,117,Corporate Auto,561.6
+OE75231,Washington,10656.88195,Yes,Bachelor,F,88,Corporate Auto,631.743039
+OA99158,California,21423.63723,Yes,Bachelor,M,65,Corporate Auto,312.0
+RJ57593,Arizona,8044.872393,Yes,Bachelor,M,67,Personal Auto,284.000172
+MR77933,Arizona,11315.20373,Yes,Bachelor,F,101,Personal Auto,484.8
+MD87746,Oregon,7507.455372,Yes,College,M,64,Personal Auto,231.201886
+ZI47663,Arizona,12741.84754,Yes,Bachelor,F,106,Personal Auto,419.365958
+TM24806,Oregon,6005.847375,Yes,College,M,86,Personal Auto,412.8
+MT53449,Arizona,16301.9676,Yes,Master,F,85,Personal Auto,574.024018
+IH35630,Oregon,41787.90343,Yes,High School or Below,F,119,Personal Auto,571.2
+PW95813,Oregon,2886.451602,Yes,High School or Below,F,78,Personal Auto,486.278557
+YA10507,California,2471.528431,Yes,High School or Below,M,61,Special Auto,114.273025
+PH83205,Oregon,2810.464447,Yes,Bachelor,M,71,Corporate Auto,340.8
+WS60888,California,16473.16905,Yes,Bachelor,M,106,Personal Auto,508.8
+EW34780,California,11315.20373,Yes,Bachelor,F,101,Personal Auto,484.8
+TG37225,California,4636.54647,Yes,College,M,66,Personal Auto,316.8
+TG70775,California,20096.89337,Yes,High School or Below,F,71,Personal Auto,379.029102
+EE99484,Washington,2514.59196,Yes,High School or Below,F,65,Corporate Auto,156.124914
+VN59368,California,6521.368813,Yes,College,F,82,Personal Auto,393.6
+TK45392,California,5107.163002,Yes,Bachelor,F,65,Personal Auto,288.572108
+OF77789,Arizona,4254.620669,Yes,High School or Below,F,61,Personal Auto,292.8
+RG13940,California,13197.92893,Yes,College,F,68,Personal Auto,326.4
+II49996,Arizona,5555.830205,Yes,Bachelor,M,72,Personal Auto,471.443077
+ST43920,Arizona,2395.57,Yes,Doctor,F,63,Personal Auto,333.696228
+DG34434,California,5246.278375,Yes,Bachelor,F,66,Corporate Auto,456.702735
+CF46699,Oregon,3567.503755,Yes,Bachelor,M,102,Personal Auto,660.430456
+HX17929,California,10083.48688,Yes,High School or Below,F,90,Personal Auto,571.479602
+GY55092,Nevada,4772.943848,Yes,High School or Below,M,133,Personal Auto,638.4
+IK51081,California,4834.710493,Yes,College,F,66,Personal Auto,316.8
+IP77666,Nevada,10656.88195,Yes,Bachelor,F,88,Personal Auto,631.743039
+QB82117,Oregon,9048.983447,Yes,High School or Below,M,119,Personal Auto,571.2
+CN49086,California,5073.282126,Yes,Doctor,M,125,Corporate Auto,600.0
+SH74080,Oregon,7805.31287,Yes,College,F,106,Personal Auto,508.8
+OH83983,California,3528.044252,Yes,Doctor,M,92,Personal Auto,441.6
+PZ95949,Arizona,3528.044252,Yes,Doctor,M,92,Personal Auto,441.6
+HB67642,Arizona,34611.37896,Yes,High School or Below,F,109,Personal Auto,523.2
+KT46283,California,4686.469674,Yes,College,M,118,Corporate Auto,566.4
+RM87465,Arizona,5780.182197,Yes,High School or Below,M,74,Personal Auto,787.993313
+OH80943,California,2659.70565,Yes,College,F,87,Special Auto,420.041981
+UY95530,California,8658.863813,Yes,College,M,109,Personal Auto,400.181882
+UQ54273,California,11790.49617,Yes,College,M,66,Personal Auto,316.8
+AA56476,Arizona,5595.389905,Yes,High School or Below,F,71,Corporate Auto,340.8
+IL19217,California,3939.00637,Yes,Bachelor,F,99,Personal Auto,882.871945
+ZW79814,California,6689.022728,Yes,High School or Below,M,84,Personal Auto,599.000883
+NT43594,Nevada,2248.449633,Yes,Bachelor,F,63,Personal Auto,347.857619
+OI48267,California,6047.02516,Yes,College,M,76,Personal Auto,364.8
+EJ44139,Oregon,21423.63723,Yes,Bachelor,M,65,Personal Auto,312.0
+IW54903,California,7200.664877,Yes,College,F,66,Personal Auto,316.8
+TW64385,California,5528.212807,Yes,Bachelor,M,72,Corporate Auto,345.6
+RI24911,Arizona,7507.455372,Yes,College,M,64,Personal Auto,231.201886
+YE88490,Arizona,5380.898636,Yes,College,F,67,Personal Auto,321.6
+II27516,California,6366.225775,Yes,High School or Below,M,80,Personal Auto,384.0
+TG60853,Nevada,6265.343299,Yes,Doctor,F,84,Corporate Auto,481.025786
+XI56955,Washington,5504.139033,Yes,Bachelor,F,73,Personal Auto,350.4
+FG77231,Oregon,12741.84754,Yes,Bachelor,F,106,Personal Auto,419.365958
+QM78112,Washington,2810.464447,Yes,Bachelor,M,71,Personal Auto,340.8
+ZS36394,California,5504.139033,Yes,Bachelor,F,73,Corporate Auto,350.4
+FP45327,Washington,9095.049868,Yes,College,M,116,Personal Auto,556.8
+LP34743,Oregon,4726.869327,Yes,Bachelor,F,124,Personal Auto,839.348464
+YV88022,Washington,6689.022728,Yes,High School or Below,M,84,Personal Auto,599.000883
+NI71089,California,4650.063763,Yes,College,M,65,Personal Auto,468.0
+DZ89536,Oregon,3237.996209,Yes,Master,M,83,Corporate Auto,326.281835
+MD33155,California,2580.849899,Yes,College,M,66,Corporate Auto,316.8
+BC87161,Oregon,2759.978287,Yes,Bachelor,M,69,Personal Auto,331.2
+JV68002,Washington,5926.729379,Yes,College,M,96,Corporate Auto,460.8
+FX67699,Oregon,4250.282624,Yes,High School or Below,F,61,Corporate Auto,292.8
+NW65065,California,4254.620669,Yes,High School or Below,F,61,Corporate Auto,292.8
+HW19506,Arizona,5597.12496,Yes,High School or Below,F,139,Personal Auto,667.2
+LI31082,California,12741.84754,Yes,Bachelor,F,106,Personal Auto,419.365958
+NV61299,Arizona,27789.69235,Yes,Bachelor,F,89,Corporate Auto,395.729716
+TN73558,Arizona,3731.504584,Yes,High School or Below,F,96,Personal Auto,460.8
+ZB91993,Arizona,5926.729379,Yes,College,M,96,Personal Auto,460.8
+JO60130,California,5838.89915,Yes,High School or Below,M,73,Personal Auto,281.295903
+AZ31562,Arizona,5498.940679,Yes,College,M,73,Personal Auto,350.4
+YZ67161,Oregon,13024.13012,Yes,Master,M,125,Personal Auto,900.0
+VI94769,California,2248.449633,Yes,Bachelor,F,63,Personal Auto,347.857619
+WU95334,California,7019.177186,Yes,College,M,63,Personal Auto,302.4
+QD46343,Arizona,3919.366722,Yes,High School or Below,F,97,Personal Auto,558.099357
+PL33465,Arizona,4376.363592,Yes,Bachelor,F,111,Personal Auto,60.036683
+TM14491,California,12036.62051,Yes,Bachelor,M,104,Personal Auto,499.2
+UI73553,Nevada,2359.423599,Yes,Bachelor,F,63,Personal Auto,352.394515
+EI17753,Oregon,4428.031583,Yes,High School or Below,F,110,Personal Auto,303.872752
+WZ56476,California,6265.343299,Yes,Doctor,F,84,Personal Auto,481.025786
+AY52869,California,4386.277558,Yes,College,M,67,Personal Auto,321.6
+TK45392,California,5107.163002,Yes,Bachelor,F,65,Personal Auto,288.572108
+RI24911,Arizona,7507.455372,Yes,College,M,64,Personal Auto,231.201886
+DA54619,Oregon,9035.671134,Yes,High School or Below,F,113,Personal Auto,542.4
+MO41014,Arizona,4984.618655,Yes,Bachelor,M,62,Corporate Auto,80.73124
+RU76604,Arizona,2580.849899,Yes,College,M,66,Personal Auto,316.8
+JW94491,California,11790.49617,Yes,College,M,66,Personal Auto,316.8
+VH62312,Nevada,2674.730716,Yes,College,M,69,Corporate Auto,331.2
+CJ81391,Oregon,7582.113842,Yes,College,M,64,Personal Auto,268.471802
+JV23769,Oregon,2725.356404,Yes,Master,F,69,Personal Auto,56.60333
+XT35473,Arizona,2300.691547,Yes,Bachelor,M,63,Personal Auto,302.4
+PS69748,Washington,8717.049833,Yes,College,M,74,Personal Auto,355.2
+AH53588,California,4636.54647,Yes,College,M,66,Personal Auto,316.8
+FB17016,Oregon,5470.060561,Yes,Bachelor,F,138,Personal Auto,702.990032
+ME22430,Nevada,2453.570794,Yes,Bachelor,M,69,Personal Auto,331.2
+FM31768,Arizona,5979.724161,Yes,High School or Below,F,76,Personal Auto,547.2
+KZ80424,Washington,8382.478392,Yes,Bachelor,M,71,Personal Auto,791.878042
+XT67997,California,5979.724161,Yes,High School or Below,F,76,Personal Auto,547.2
+BY78730,Oregon,8879.790017,Yes,High School or Below,F,113,Special Auto,528.20086
+MM70762,Arizona,9075.768214,Yes,Master,M,116,Personal Auto,158.077504
